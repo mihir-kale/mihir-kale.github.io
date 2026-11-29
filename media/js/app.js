@@ -180,13 +180,13 @@ function nowPlayingNode() {
   const profileUrl = `https://www.last.fm/user/${LASTFM_USERNAME}`;
   if (track && track.name) {
     const artists = (track.artists || []).filter(Boolean).join(", ");
-    const label = artists ? `${track.name} \u2014 ${artists}` : track.name;
+    const label = artists ? `${artists}’s ${track.name}` : track.name;
     const title = isHttpUrl(track.url)
       ? externalLink("media-title now-title", label, track.url)
       : el("span", "media-title now-title", label);
-    line.append(title, externalLink("entry-meta now-source", "last.fm", profileUrl));
+    line.append(title, externalLink("entry-meta now-source", "music", profileUrl));
   } else {
-    line.append(externalLink("media-title now-title now-link", "last.fm", profileUrl));
+    line.append(externalLink("media-title now-title now-link", "last.fm", profileUrl), el("span", "entry-meta", "music"));
   }
   addReviewMarker(line, null);
   return line;
@@ -224,8 +224,18 @@ function addReviewMarker(line, review) {
 function createCurrentEntry(item) {
   const entry = el("div", "media-entry now-entry");
   const line = el("div", "entry-line");
-  line.append(el("span", "media-title now-title", item.title));
-  if (item.creator) line.append(el("span", "entry-meta", item.creator));
+  const label = item.creator ? `${item.creator}’s ${item.title}` : item.title;
+  const medium = {
+    fiction: "book",
+    "non-fiction": "book",
+    "short-fiction": "essay",
+    "short-non-fiction": "essay",
+    film: "film",
+    album: "music",
+    podcast: "podcast"
+  }[item.mediaType] || item.mediaType;
+  line.append(el("span", "media-title now-title", label));
+  if (medium) line.append(el("span", "entry-meta", medium));
   addReviewMarker(line, item.microreview);
   entry.append(line);
   return entry;
