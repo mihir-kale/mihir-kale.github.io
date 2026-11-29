@@ -50,7 +50,7 @@ export const TYPE_LABELS = {
 export const GROUP_LABELS = {
   books: "Books",
   essays: "Essays",
-  movies: "Movies",
+  movies: "Film",
   music: "Music",
   podcasts: "Podcasts"
 };
