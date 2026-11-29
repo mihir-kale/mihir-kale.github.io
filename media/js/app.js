@@ -343,9 +343,26 @@ function buildRecommendationCell() {
   return section;
 }
 
+// Move the single sidebar node into the archive only on mobile.
+const mobileWall = window.matchMedia("(max-width: 640px)");
+const wallPanel = document.getElementById("streamPanel");
+const wallPage = document.querySelector(".media-page");
+function placeMobileWall() {
+  if (!wallPanel || !wallPage) return;
+  const current = indexScroll.querySelector(".current-section");
+  if (mobileWall.matches && current) {
+    if (current.nextElementSibling !== wallPanel) current.after(wallPanel);
+    wallPanel.style.gridRowEnd = "";
+  } else if (wallPanel.parentElement !== wallPage) {
+    wallPage.append(wallPanel);
+  }
+}
+mobileWall.addEventListener("change", placeMobileWall);
+
 function renderIndex(items) {
   const focused = recommendationCell?.contains(document.activeElement) ? document.activeElement : null;
   indexMasonryObserver.disconnect();
+  if (wallPanel?.parentElement === indexScroll) wallPage.append(wallPanel);
   indexScroll.replaceChildren();
 
   const currentSection = el("section", "media-type-section current-section");
@@ -375,8 +392,10 @@ function renderIndex(items) {
     indexScroll.append(section);
   }
   indexScroll.append(buildRecommendationCell());
+  placeMobileWall();
   if (focused) focused.focus({ preventScroll: true });
   for (const section of indexScroll.children) {
+    if (section === wallPanel) continue;
     sizeIndexSection(section);
     indexMasonryObserver.observe(section);
   }
