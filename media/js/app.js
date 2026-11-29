@@ -234,7 +234,18 @@ function createArticleItem(article) {
   return row;
 }
 
+// One-pixel grid tracks allow each section to end independently.
+function sizeIndexSection(section) {
+  const span = Math.max(1, Math.ceil(section.getBoundingClientRect().height + 24));
+  const value = "span " + span;
+  if (section.style.gridRowEnd !== value) section.style.gridRowEnd = value;
+}
+const indexMasonryObserver = new ResizeObserver((entries) => {
+  for (const entry of entries) sizeIndexSection(entry.target);
+});
+
 function renderIndex(items) {
+  indexMasonryObserver.disconnect();
   indexScroll.replaceChildren();
 
   const currentSection = el("section", "media-type-section current-section");
@@ -269,6 +280,10 @@ function renderIndex(items) {
     indexScroll.append(section);
   }
   if (!groups.length) indexScroll.append(el("p", "empty-msg", "No works found."));
+  for (const section of indexScroll.children) {
+    sizeIndexSection(section);
+    indexMasonryObserver.observe(section);
+  }
 }
 
 // ---------------- gallery rendering + masonry ----------------
