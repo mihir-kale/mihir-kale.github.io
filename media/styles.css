@@ -126,7 +126,7 @@ input,textarea,select,button{text-transform:lowercase}
   font-size:.58rem;
   font-weight:400;
   letter-spacing:.2em;
-  text-transform:uppercase;
+  text-transform: lowercase;
 }
 .rail-title::before{content:"\25B8";color:var(--ink);margin-right:.4rem}
 .rail-count{color:var(--ink);font-weight:400}
@@ -631,7 +631,7 @@ select.editor-input{cursor:pointer}
   line-height: 16px;
   letter-spacing: normal;
   color: var(--ink);
-  text-transform: none;
+  text-transform: lowercase;
 }
 
 .index-scroll {
@@ -651,7 +651,7 @@ select.editor-input{cursor:pointer}
   line-height: 16px;
   letter-spacing: normal;
   color: var(--ink);
-  text-transform: none;
+  text-transform: lowercase;
 }
 .media-type-section {
   margin-top: 24px;
@@ -667,7 +667,7 @@ select.editor-input{cursor:pointer}
   line-height: 16px;
   letter-spacing: normal;
   color: var(--ink);
-  text-transform: none;
+  text-transform: lowercase;
 }
 
 .subsection-heading {
@@ -678,7 +678,7 @@ select.editor-input{cursor:pointer}
   line-height: 14px;
   letter-spacing: normal;
   color: var(--ink-soft);
-  text-transform: none;
+  text-transform: lowercase;
 }
 .media-type-heading + .subsection-heading {
   margin-top: 0;
@@ -728,7 +728,7 @@ select.editor-input{cursor:pointer}
   font-size: 12px;
   font-weight: 400;
   color: var(--ink-soft);
-  text-transform: none;
+  text-transform: lowercase;
 }
 .media-entry[data-selected="true"] .media-title {
   font-weight: 400;
@@ -755,7 +755,7 @@ select.editor-input{cursor:pointer}
   cursor: pointer;
   white-space: normal;
   overflow-wrap: anywhere;
-  text-transform: none;
+  text-transform: lowercase;
   text-decoration: none;
 }
 .media-title:hover {
@@ -804,7 +804,7 @@ select.editor-input{cursor:pointer}
   line-height: 18px;
   text-decoration: none;
   overflow-wrap: anywhere;
-  text-transform: none;
+  text-transform: lowercase;
 }
 .shelf-title:hover {
   text-decoration: underline;
@@ -821,7 +821,7 @@ select.editor-input{cursor:pointer}
   font-weight: 400;
   line-height: 16px;
   color: var(--ink-soft);
-  text-transform: none;
+  text-transform: lowercase;
   overflow-wrap: anywhere;
 }
 
@@ -847,7 +847,7 @@ select.editor-input{cursor:pointer}
   background: transparent;
   cursor: pointer;
   transition: outline-color 120ms ease;
-  text-transform: none;
+  text-transform: lowercase;
 }
 .gallery-item[data-selected="true"] {
   outline: 2px solid var(--ink);
@@ -879,7 +879,7 @@ select.editor-input{cursor:pointer}
   font-size: 12px;
   color: var(--ink);
   padding: 8px;
-  text-transform: none;
+  text-transform: lowercase;
 }
 
 .empty-msg {
@@ -887,7 +887,7 @@ select.editor-input{cursor:pointer}
   font-size: 12px;
   color: var(--ink-soft);
   padding: 8px 0;
-  text-transform: none;
+  text-transform: lowercase;
 }
 
 :focus-visible {
@@ -903,3 +903,29 @@ body { min-height: 100vh; display: flex; flex-direction: column; }
 
 /* hide old rails */
 .shell { display: none; }
+
+/* Responsive three-column archive; keep each medium together. */
+.index-scroll {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 32px;
+  align-items: start;
+  align-content: start;
+}
+.media-type-section {
+  min-width: 0;
+  margin: 0;
+}
+.entry-meta {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 45%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1000px) {
+  .index-scroll { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+}
+@media (max-width: 640px) {
+  .index-scroll { grid-template-columns: minmax(0, 1fr); }
+}
