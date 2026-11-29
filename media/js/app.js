@@ -286,7 +286,8 @@ let recommendationCell;
 function buildRecommendationCell() {
   if (recommendationCell) return recommendationCell;
   const section = el("section", "media-type-section recommendation-section");
-  section.append(el("h2", "media-type-heading", "recommend me something"));
+  const disclosure = el("details", "recommendation-disclosure");
+  disclosure.append(el("summary", "recommendation-summary media-type-heading", "recommend me something"));
   const form = el("form", "recommendation-form");
   const author = el("input", "recommendation-input");
   author.type = "text"; author.placeholder = "author"; author.maxLength = 200;
@@ -336,7 +337,8 @@ function buildRecommendationCell() {
       send.disabled = false;
     }
   });
-  section.append(form);
+  disclosure.append(form);
+  section.append(disclosure);
   recommendationCell = section;
   return section;
 }
