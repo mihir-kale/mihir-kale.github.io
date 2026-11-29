@@ -16,7 +16,7 @@
       if (localStorage.getItem("media:theme:v1") === "dark") document.documentElement.setAttribute("data-theme", "dark");
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261129s">
+  <link rel="stylesheet" href="styles.css?v=20261129t">
 </head>
 <body>
 
@@ -30,7 +30,6 @@
         <button class="stream-toggle media-type-heading" type="button" id="streamToggle" aria-expanded="true" aria-controls="streamEntries">stream of consumption <span class="stream-chevron" aria-hidden="true">−</span></button>
       </h2>
       <button class="stream-pause" id="streamPause" type="button" aria-pressed="false" hidden>pause</button>
-      <div class="stream-entries" id="streamEntries"></div>
       <details class="wall-section" id="consciousnessPanel">
         <summary class="media-type-heading wall-summary">stream of consciousness</summary>
         <div class="wall-content" id="consciousnessEntries"></div>
@@ -39,6 +38,7 @@
         <summary class="media-type-heading wall-summary">about</summary>
         <div class="wall-content" id="aboutContent">an experiment in conscious consumption and reflection — a space to trace ideas, make connections, and spark creativity. the stream of consumption is inspired by <a href="https://aldaily.com/" target="_blank" rel="noopener noreferrer">aldaily.com</a>, and the favorites by <a href="https://extension765.com/blogs/soderblog/seen-read-2025" target="_blank" rel="noopener noreferrer">soderblog</a>.</div>
       </details>
+      <div class="stream-entries" id="streamEntries"></div>
     </aside>
   </main>
 
