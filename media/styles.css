@@ -1101,3 +1101,42 @@ button.review-marker:hover { text-decoration: underline; }
   .stream-panel { height: auto; overflow: visible; }
   .stream-entries { flex: none; }
 }
+
+/* Persistent vertical sidebar rail; each tab owns the entire fifth column. */
+.stream-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px;
+  gap: 12px;
+  padding: 16px 8px 0 0;
+}
+.media-page { grid-template-columns: minmax(0, 4fr) minmax(0, 1fr); }
+.media-page.stream-collapsed { grid-template-columns: minmax(0, 1fr) 40px; }
+.stream-panel.is-collapsed { grid-template-columns: 30px; gap: 0; padding: 16px 5px; }
+.stream-panel.is-collapsed .wall-panels { display: none; }
+.wall-panels, .wall-pane { min-width: 0; min-height: 0; height: 100%; overflow: hidden; }
+.wall-pane { display: flex; flex-direction: column; }
+.wall-pane[hidden] { display: none; }
+.wall-pane .wall-content { max-height: none; overflow-y: auto; }
+.wall-rail { display: flex; flex-direction: column; align-items: center; gap: 22px; overflow-y: auto; min-height: 0; }
+.wall-tab {
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+  flex: 0 0 auto;
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  padding: 2px;
+  font: inherit;
+  font-size: 12px;
+  text-transform: lowercase;
+  cursor: pointer;
+}
+.wall-tab:hover { text-decoration: underline; }
+.wall-sign { display: inline-block; margin-bottom: 4px; }
+@media (max-width: 640px) {
+  .stream-panel, .stream-panel.is-collapsed { display: flex; flex-direction: column-reverse; gap: 12px; height: auto; padding: 16px; }
+  .wall-rail { flex-direction: row; flex-wrap: wrap; gap: 12px; align-items: baseline; }
+  .wall-tab { writing-mode: horizontal-tb; }
+  .wall-sign { margin-bottom: 0; }
+  .wall-panels, .wall-pane { height: auto; overflow: visible; }
+}
