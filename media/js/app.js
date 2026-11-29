@@ -602,7 +602,12 @@ function renderStream() {
   if (stream.dataset.signature === signature) return;
   stream.dataset.signature = signature;
   const list = el("div", "stream-ticker-list");
-  for (const article of visible) list.append(createArticleItem(article));
+  for (const article of visible) {
+    const url = isHttpUrl(article.url) && !/^https?:\/\/(?:www\.)?removepaywall\.com(?:\/|$)/i.test(article.url)
+      ? "https://removepaywall.com/" + article.url
+      : article.url;
+    list.append(createArticleItem({ ...article, url }));
+  }
   if (!visible.length) list.append(el("p", "empty-msg", "nothing here yet"));
   stream.replaceChildren(list);
   stream.scrollTop = 0;
