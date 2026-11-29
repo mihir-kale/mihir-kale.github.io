@@ -644,23 +644,35 @@ function setupStreamTicker(entries) {
 
 function setupStream() {
   const panel = document.getElementById("streamPanel");
-  const toggle = document.getElementById("streamToggle");
   const entries = document.getElementById("streamEntries");
   const page = document.querySelector(".media-page");
-  if (!panel || !toggle || !entries || !page) return;
-  let collapsed = false;
-  try { collapsed = localStorage.getItem("media:stream:collapsed") === "true"; } catch {}
+  if (!panel || !entries || !page) return;
+  const tabs = [...panel.querySelectorAll(".wall-tab")];
+  let active = "consumptionPanel";
+  try {
+    const saved = localStorage.getItem("media:wall:active");
+    if (saved === "" || tabs.some(tab => tab.getAttribute("aria-controls") === saved)) active = saved;
+    else if (localStorage.getItem("media:stream:collapsed") === "true") active = "";
+  } catch {}
   function apply() {
+    const collapsed = !active;
     panel.classList.toggle("is-collapsed", collapsed);
     page.classList.toggle("stream-collapsed", collapsed);
-    entries.hidden = collapsed;
-    toggle.setAttribute("aria-expanded", String(!collapsed));
-    toggle.querySelector(".stream-chevron").textContent = collapsed ? "+" : "−";
+    for (const tab of tabs) {
+      const id = tab.getAttribute("aria-controls");
+      const open = active === id;
+      const pane = document.getElementById(id);
+      if (pane) pane.hidden = !open;
+      tab.setAttribute("aria-expanded", String(open));
+      tab.querySelector(".wall-sign").textContent = open ? "−" : "+";
+    }
+    entries.hidden = active !== "consumptionPanel";
   }
-  toggle.addEventListener("click", () => {
-    collapsed = !collapsed;
+  for (const tab of tabs) tab.addEventListener("click", () => {
+    const id = tab.getAttribute("aria-controls");
+    active = active === id ? "" : id;
     apply();
-    try { localStorage.setItem("media:stream:collapsed", String(collapsed)); } catch {}
+    try { localStorage.setItem("media:wall:active", active); } catch {}
   });
   apply();
   setupStreamTicker(entries);
