@@ -671,6 +671,7 @@ select.editor-input{cursor:pointer}
 }
 
 .subsection-heading {
+  font-style: italic;
   margin: 16px 0 8px;
   font-family: var(--font);
   font-size: 10px;
