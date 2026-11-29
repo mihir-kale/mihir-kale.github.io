@@ -995,3 +995,34 @@ body { min-height: 100vh; display: flex; flex-direction: column; }
   }
   .stream-panel.is-collapsed .stream-chevron { right: 0; }
 }
+
+/* Microreview disclosure follows each title; empty markers are placeholders. */
+.review-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+}
+.review-title-row .media-title { flex: 0 1 auto; }
+.review-marker {
+  flex: 0 0 auto;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 10px;
+  line-height: 1.4;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+button.review-marker { cursor: pointer; color: var(--ink); }
+button.review-marker:hover { text-decoration: underline; }
+.review-marker--empty { opacity: .65; }
+.microreview {
+  margin: 5px 0 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.microreview[hidden] { display: none; }
