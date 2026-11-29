@@ -1,4 +1,4 @@
-import { loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261128j";
+import { loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261129g";
 import { resolveCover } from "./covers.js?v=20261128j";
 import { signIn, signOut, getSession } from "./auth.js?v=20261128j";
 import { loadNowPlaying } from "./lastfm.js?v=20261128j";
@@ -22,9 +22,9 @@ const THEME_KEY = "media:theme:v1";
 
 // One global "currently" block sits above the medium sections. Favorites and
 // on-my-shelf are capped per medium so no single type dominates the column.
-const GROUP_ORDER = ["books", "short-fiction", "essays", "movies", "music", "podcasts"];
+const GROUP_ORDER = ["books", "essays", "movies", "music", "podcasts"];
 const MEDIUM_LIMIT = 6;
-const ARTICLE_GROUP = "essays";
+
 
 const REST = `${SUPABASE_URL}/rest/v1`;
 const WRITE_HEADERS = {
@@ -150,21 +150,13 @@ function groupedByMedium(list) {
     if (state.dismissed.has(item.id)) continue;
     const itemList = effectiveList(item);
     if (itemList !== list) continue;
-    // Legacy feed rows are already folded into the RSS article shelf below.
+    // Unpromoted legacy feed rows belong to the stream, not curated shelves.
     if (item.source === "feed" && itemList !== "recommend") continue;
     if (query && !matches(item, query)) continue;
     const group = MEDIA_TYPE_TO_GROUP[item.mediaType];
     if (group) add(group, { kind: "entry", item });
   }
 
-  // RSS articles are essays on my shelf, sharing the same six-entry cap.
-  if (list === "shelf") {
-    for (const article of state.articles) {
-      if (state.dismissed.has(article.id)) continue;
-      if (query && !matchesArticle(article, query)) continue;
-      add(ARTICLE_GROUP, { kind: "article", article });
-    }
-  }
   return groups;
 }
 
@@ -273,8 +265,7 @@ function renderIndex(items) {
     if (shelfItems.length) {
       section.append(el("h3", "subsection-heading", "on my shelf"));
       for (const value of shelfItems) {
-        if (value.kind === "article") section.append(createArticleItem(value.article));
-        else section.append(createEntry(value.item));
+        section.append(createEntry(value.item));
       }
     }
     indexScroll.append(section);
@@ -450,6 +441,48 @@ function renderShelf() {
   }
 }
 
+function renderStream() {
+  const stream = document.getElementById("streamEntries");
+  if (!stream) return;
+  const query = state.query.trim().toLowerCase();
+  const seen = new Set();
+  const articles = state.articles.concat(state.items
+    .filter(item => item.source === "feed" && effectiveList(item) !== "recommend")
+    .map(item => ({ id: item.id, title: item.title, source: item.creator, url: item.url })));
+  stream.replaceChildren();
+  for (const article of articles) {
+    if (state.dismissed.has(article.id) || !matchesArticle(article, query)) continue;
+    const key = article.url || article.title;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    stream.append(createArticleItem(article));
+  }
+  if (!stream.children.length) stream.append(el("p", "empty-msg", "nothing here yet"));
+}
+
+function setupStream() {
+  const panel = document.getElementById("streamPanel");
+  const toggle = document.getElementById("streamToggle");
+  const entries = document.getElementById("streamEntries");
+  const page = document.querySelector(".media-page");
+  if (!panel || !toggle || !entries || !page) return;
+  let collapsed = false;
+  try { collapsed = localStorage.getItem("media:stream:collapsed") === "true"; } catch {}
+  function apply() {
+    panel.classList.toggle("is-collapsed", collapsed);
+    page.classList.toggle("stream-collapsed", collapsed);
+    entries.hidden = collapsed;
+    toggle.setAttribute("aria-expanded", String(!collapsed));
+    toggle.querySelector(".stream-chevron").textContent = collapsed ? "+" : "−";
+  }
+  toggle.addEventListener("click", () => {
+    collapsed = !collapsed;
+    apply();
+    try { localStorage.setItem("media:stream:collapsed", String(collapsed)); } catch {}
+  });
+  apply();
+}
+
 function renderAll() {
   const items = filteredItems();
   filteredCache = items;
@@ -457,6 +490,7 @@ function renderAll() {
   if (state.selectedMediaId && !ids.has(state.selectedMediaId)) state.selectedMediaId = null;
 
   renderIndex(items);
+  renderStream();
   if (COVER_ART_ENABLED) renderGallery(items);
   applySelectionStyles();
 }
@@ -768,6 +802,7 @@ window.addEventListener("resize", () => {
 });
 
 setupTheme();
+setupStream();
 setupHelp();
 buildAuthDialog();
 buildEditor();
