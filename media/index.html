@@ -16,7 +16,7 @@
       if (localStorage.getItem("media:theme:v1") === "dark") document.documentElement.setAttribute("data-theme", "dark");
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261129t">
+  <link rel="stylesheet" href="styles.css?v=20261129u">
 </head>
 <body>
 
@@ -26,19 +26,23 @@
       <div class="index-scroll" id="indexScroll"></div>
     </section>
     <aside class="stream-panel" id="streamPanel" aria-label="sidebar">
-      <h2 class="media-type-heading">
-        <button class="stream-toggle media-type-heading" type="button" id="streamToggle" aria-expanded="true" aria-controls="streamEntries">stream of consumption <span class="stream-chevron" aria-hidden="true">−</span></button>
-      </h2>
-      <button class="stream-pause" id="streamPause" type="button" aria-pressed="false" hidden>pause</button>
-      <details class="wall-section" id="consciousnessPanel">
-        <summary class="media-type-heading wall-summary">stream of consciousness</summary>
-        <div class="wall-content" id="consciousnessEntries"></div>
-      </details>
-      <details class="wall-section" id="aboutPanel">
-        <summary class="media-type-heading wall-summary">about</summary>
-        <div class="wall-content" id="aboutContent">an experiment in conscious consumption and reflection — a space to trace ideas, make connections, and spark creativity. the stream of consumption is inspired by <a href="https://aldaily.com/" target="_blank" rel="noopener noreferrer">aldaily.com</a>, and the favorites by <a href="https://extension765.com/blogs/soderblog/seen-read-2025" target="_blank" rel="noopener noreferrer">soderblog</a>.</div>
-      </details>
-      <div class="stream-entries" id="streamEntries"></div>
+      <div class="wall-panels">
+        <section class="wall-pane" id="consumptionPanel" aria-labelledby="streamToggle">
+          <button class="stream-pause" id="streamPause" type="button" aria-pressed="false" hidden>pause</button>
+          <div class="stream-entries" id="streamEntries"></div>
+        </section>
+        <section class="wall-pane" id="aboutPanel" aria-labelledby="aboutToggle" hidden>
+          <div class="wall-content" id="aboutContent">an experiment in conscious consumption and reflection — a space to trace ideas, make connections, and spark creativity. the stream of consumption is inspired by <a href="https://aldaily.com/" target="_blank" rel="noopener noreferrer">aldaily.com</a>, and the favorites by <a href="https://extension765.com/blogs/soderblog/seen-read-2025" target="_blank" rel="noopener noreferrer">soderblog</a>.</div>
+        </section>
+        <section class="wall-pane" id="consciousnessPanel" aria-labelledby="consciousnessToggle" hidden>
+          <div class="wall-content" id="consciousnessEntries"></div>
+        </section>
+      </div>
+      <nav class="wall-rail" aria-label="sidebar sections">
+        <button class="wall-tab" id="streamToggle" type="button" aria-expanded="true" aria-controls="consumptionPanel"><span class="wall-sign" aria-hidden="true">−</span> stream of consumption</button>
+        <button class="wall-tab" id="aboutToggle" type="button" aria-expanded="false" aria-controls="aboutPanel"><span class="wall-sign" aria-hidden="true">+</span> about</button>
+        <button class="wall-tab" id="consciousnessToggle" type="button" aria-expanded="false" aria-controls="consciousnessPanel"><span class="wall-sign" aria-hidden="true">+</span> stream of consciousness</button>
+      </nav>
     </aside>
   </main>
 
@@ -46,6 +50,6 @@
     <p class="notice">This board needs JavaScript. Enable it and reload.</p>
   </noscript>
 
-  <script type="module" src="js/app.js?v=20261129q"></script>
+  <script type="module" src="js/app.js?v=20261129u"></script>
 </body>
 </html>
