@@ -1140,3 +1140,12 @@ button.review-marker:hover { text-decoration: underline; }
   .wall-sign { margin-bottom: 0; }
   .wall-panels, .wall-pane { height: auto; overflow: visible; }
 }
+
+/* Mobile archive is a natural vertical stack with the wall after currently. */
+@media (max-width: 640px) {
+  .index-scroll { display: flex; flex-direction: column; gap: 24px; }
+  .index-scroll > .media-type-section { width: 100%; }
+  .index-scroll > .stream-panel,
+  .index-scroll > .stream-panel.is-collapsed { width: 100%; padding: 0; flex: none; }
+  .index-scroll .stream-entries { max-height: 55vh; overflow-y: auto; }
+}
