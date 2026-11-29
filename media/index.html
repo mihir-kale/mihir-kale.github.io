@@ -16,7 +16,7 @@
       if (localStorage.getItem("media:theme:v1") === "dark") document.documentElement.setAttribute("data-theme", "dark");
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261129h">
+  <link rel="stylesheet" href="styles.css?v=20261129o">
 </head>
 <body>
 
@@ -29,6 +29,7 @@
       <h2 class="media-type-heading">
         <button class="stream-toggle media-type-heading" type="button" id="streamToggle" aria-expanded="true" aria-controls="streamEntries">stream of consumption <span class="stream-chevron" aria-hidden="true">−</span></button>
       </h2>
+      <button class="stream-pause" id="streamPause" type="button" aria-pressed="false" hidden>pause</button>
       <div class="stream-entries" id="streamEntries"></div>
     </aside>
   </main>
@@ -37,6 +38,6 @@
     <p class="notice">This board needs JavaScript. Enable it and reload.</p>
   </noscript>
 
-  <script type="module" src="js/app.js?v=20261129n"></script>
+  <script type="module" src="js/app.js?v=20261129o"></script>
 </body>
 </html>
