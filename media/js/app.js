@@ -1,4 +1,4 @@
-import { loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261129j";
+import { isPromotionalTitle, loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261129n";
 import { resolveCover } from "./covers.js?v=20261128j";
 import { signIn, signOut, getSession } from "./auth.js?v=20261128j";
 import { loadNowPlaying } from "./lastfm.js?v=20261128j";
@@ -487,6 +487,7 @@ function renderStream() {
   if (!stream) return;
   const query = state.query.trim().toLowerCase();
   const seen = new Set();
+  const publicationCounts = new Map();
   const feedItems = state.items.filter(item => item.source === "feed" && effectiveList(item) !== "recommend");
   const latestPodcasts = new Map();
   for (const item of feedItems) {
@@ -504,10 +505,14 @@ function renderStream() {
     .map(item => ({ id: item.id, title: item.title, source: item.creator, url: item.url })));
   stream.replaceChildren();
   for (const article of articles) {
-    if (state.dismissed.has(article.id) || !matchesArticle(article, query)) continue;
+    if (state.dismissed.has(article.id) || !matchesArticle(article, query) || isPromotionalTitle(article.title)) continue;
     const key = article.url || article.title;
     if (seen.has(key)) continue;
+    const publication = (article.source || "unknown").trim().toLowerCase().replace(/^the\s+/, "").replace(/\s+/g, " ");
+    const count = publicationCounts.get(publication) || 0;
+    if (count >= 3) continue;
     seen.add(key);
+    publicationCounts.set(publication, count + 1);
     stream.append(createArticleItem(article));
   }
   if (!stream.children.length) stream.append(el("p", "empty-msg", "nothing here yet"));
