@@ -659,8 +659,7 @@ select.editor-input{cursor:pointer}
 
 .media-type-heading {
   margin: 0 0 10px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--grid);
+  text-align: center;
   font-family: var(--font);
   font-size: 12px;
   font-weight: 400;
