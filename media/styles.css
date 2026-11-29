@@ -1062,3 +1062,11 @@ button.review-marker:hover { text-decoration: underline; }
 .recommendation-send:disabled { opacity: .5; cursor: wait; }
 .recommendation-status { margin: 0; font-size: 11px; color: var(--ink-soft); }
 .recommendation-status:empty { display: none; }
+
+.recommendation-summary {
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+.recommendation-disclosure[open] .recommendation-summary { margin-bottom: 10px; }
+.recommendation-section .recommendation-send { align-self: flex-start; }
