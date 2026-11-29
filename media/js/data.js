@@ -21,7 +21,7 @@ export const SHELF_LIMIT = 10;
 
 // Marketing titles are noise on a reading shelf. Keep the match narrow so
 // legitimate articles about discounts still get through.
-const PROMOTIONAL_TITLE = /\b(?:coupons?|promo(?:tion)?\s+codes?|discount(?:s)?\s+codes?|deal of the day|\d{1,2}\s?%\s?off)\b|\bsave\s+\d{1,2}\s?%/i;
+const PROMOTIONAL_TITLE = /\b(?:coupons?|promo(?:tion)?\s+codes?|discounts?|deals?|black friday|cyber monday|prime day|sale prices?|price drops?|clearance|save (?:up to )?\$?\d+|\d{1,3}\s*%\s*off)\b/i;
 
 export function isPromotionalTitle(title) {
   return PROMOTIONAL_TITLE.test(String(title ?? ""));
@@ -192,7 +192,7 @@ export function mixSources(articles, limit = SHELF_LIMIT) {
   for (let index = 0; mixed.length < limit; index++) {
     let added = false;
     for (const group of ordered) {
-      if (index >= group.length) continue;
+      if (index >= group.length || index >= 3) continue;
       mixed.push(group[index]);
       added = true;
       if (mixed.length >= limit) break;
