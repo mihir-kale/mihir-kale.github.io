@@ -49,7 +49,6 @@ export const TYPE_LABELS = {
 
 export const GROUP_LABELS = {
   books: "Books",
-  "short-fiction": "Short fiction",
   essays: "Essays",
   movies: "Movies",
   music: "Music",
@@ -60,7 +59,7 @@ export const GROUP_LABELS = {
 export const MEDIA_TYPE_TO_GROUP = {
   fiction: "books",
   "non-fiction": "books",
-  "short-fiction": "short-fiction",
+  "short-fiction": "essays",
   "short-non-fiction": "essays",
   film: "movies",
   album: "music",
