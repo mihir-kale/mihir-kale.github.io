@@ -188,7 +188,6 @@ function nowPlayingNode() {
   } else {
     line.append(externalLink("media-title now-title now-link", "last.fm", profileUrl), el("span", "entry-meta", "music"));
   }
-  addReviewMarker(line, null);
   return line;
 }
 
@@ -236,7 +235,6 @@ function createCurrentEntry(item) {
   }[item.mediaType] || item.mediaType;
   line.append(el("span", "media-title now-title", label));
   if (medium) line.append(el("span", "entry-meta", medium));
-  addReviewMarker(line, item.microreview);
   entry.append(line);
   return entry;
 }
