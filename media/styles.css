@@ -1070,3 +1070,10 @@ button.review-marker:hover { text-decoration: underline; }
 }
 .recommendation-disclosure[open] .recommendation-summary { margin-bottom: 10px; }
 .recommendation-section .recommendation-send { align-self: flex-start; }
+
+/* Additional sections on the collapsible sidebar wall. */
+.wall-section { flex: 0 0 auto; min-width: 0; margin: 12px 0; }
+.wall-summary { cursor: pointer; margin: 0; }
+.wall-section[open] .wall-summary { margin-bottom: 10px; }
+.wall-content { color: var(--ink-soft); font-size: 12px; line-height: 1.5; max-height: 30vh; overflow-y: auto; }
+.stream-panel.is-collapsed .wall-section { display: none; }
