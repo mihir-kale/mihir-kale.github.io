@@ -1,4 +1,4 @@
-import { loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261129g";
+import { loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261129h";
 import { resolveCover } from "./covers.js?v=20261128j";
 import { signIn, signOut, getSession } from "./auth.js?v=20261128j";
 import { loadNowPlaying } from "./lastfm.js?v=20261128j";
@@ -146,12 +146,17 @@ function groupedByMedium(list) {
     if (bucket.length < MEDIUM_LIMIT) bucket.push(value);
   };
 
-  for (const item of ordered(pool)) {
+  const candidates = list === "reviewed"
+    ? [...state.items].sort((a, b) => (Date.parse(b.reviewedAt || "") || 0) - (Date.parse(a.reviewedAt || "") || 0) || (consumed(b) || 0) - (consumed(a) || 0))
+    : ordered(pool);
+  for (const item of candidates) {
     if (state.dismissed.has(item.id)) continue;
     const itemList = effectiveList(item);
-    if (itemList !== list) continue;
+    if (list === "reviewed") {
+      if (!item.microreview || !item.microreview.trim()) continue;
+    } else if (itemList !== list) continue;
     // Unpromoted legacy feed rows belong to the stream, not curated shelves.
-    if (item.source === "feed" && itemList !== "recommend") continue;
+    if (item.source === "feed" && itemList !== "recommend" && list !== "reviewed") continue;
     if (query && !matches(item, query)) continue;
     const group = MEDIA_TYPE_TO_GROUP[item.mediaType];
     if (group) add(group, { kind: "entry", item });
@@ -183,7 +188,37 @@ function nowPlayingNode() {
   } else {
     line.append(externalLink("media-title now-title now-link", "last.fm", profileUrl));
   }
+  addReviewMarker(line, null);
   return line;
+}
+
+// A real review can be revealed inline. Until one exists the marker is inert.
+function addReviewMarker(line, review) {
+  const title = line.firstElementChild;
+  if (!title) return;
+  const heading = el("div", "review-title-row");
+  title.replaceWith(heading);
+  heading.append(title);
+  const value = typeof review === "string" ? review.trim() : "";
+  const marker = el(value ? "button" : "span", "review-marker", ">>>");
+  if (value) {
+    marker.type = "button";
+    marker.setAttribute("aria-label", "show microreview");
+    marker.setAttribute("aria-expanded", "false");
+    const text = el("p", "microreview", value);
+    text.hidden = true;
+    marker.addEventListener("click", () => {
+      text.hidden = !text.hidden;
+      marker.setAttribute("aria-expanded", String(!text.hidden));
+      marker.setAttribute("aria-label", text.hidden ? "show microreview" : "hide microreview");
+    });
+    line.append(text);
+  } else {
+    marker.classList.add("review-marker--empty");
+    marker.title = "no microreview yet";
+    marker.setAttribute("aria-label", "no microreview yet");
+  }
+  heading.append(marker);
 }
 
 function createCurrentEntry(item) {
@@ -191,6 +226,7 @@ function createCurrentEntry(item) {
   const line = el("div", "entry-line");
   line.append(el("span", "media-title now-title", item.title));
   if (item.creator) line.append(el("span", "entry-meta", item.creator));
+  addReviewMarker(line, item.microreview);
   entry.append(line);
   return entry;
 }
@@ -209,6 +245,7 @@ function createEntry(item) {
   if (item.creator) {
     line.append(el("span", "entry-meta", item.creator));
   }
+  addReviewMarker(line, item.microreview);
   entry.append(line);
   return entry;
 }
@@ -222,6 +259,7 @@ function createArticleItem(article) {
     : el("span", "media-title", label);
   line.append(title);
   if (article.source) line.append(el("span", "entry-meta", article.source));
+  addReviewMarker(line, article.microreview);
   row.append(line);
   return row;
 }
@@ -249,8 +287,8 @@ function renderIndex(items) {
   indexScroll.append(currentSection);
 
   const favorites = groupedByMedium("recommend");
-  const shelf = groupedByMedium("shelf");
-  const groups = GROUP_ORDER.filter((group) => favorites.has(group) || shelf.has(group));
+  const reviewed = groupedByMedium("reviewed");
+  const groups = GROUP_ORDER;
   for (const group of groups) {
     const section = el("section", "media-type-section");
     section.append(el("h2", "media-type-heading", (GROUP_LABELS[group] || group).toLowerCase()));
@@ -261,13 +299,9 @@ function renderIndex(items) {
       for (const value of favoriteItems) section.append(createEntry(value.item));
     }
 
-    const shelfItems = shelf.get(group) || [];
-    if (shelfItems.length) {
-      section.append(el("h3", "subsection-heading", "on my shelf"));
-      for (const value of shelfItems) {
-        section.append(createEntry(value.item));
-      }
-    }
+    const reviewedItems = reviewed.get(group) || [];
+    section.append(el("h3", "subsection-heading", "reviewed recently"));
+    for (const value of reviewedItems) section.append(createEntry(value.item));
     indexScroll.append(section);
   }
   if (!groups.length) indexScroll.append(el("p", "empty-msg", "No works found."));
@@ -503,7 +537,7 @@ function applySelectionStyles() {
     const sel = id === state.selectedMediaId;
     entry.dataset.selected = String(sel);
     const titleBtn = entry.querySelector(".media-title");
-    if (titleBtn) titleBtn.setAttribute("aria-pressed", String(sel));
+    if (titleBtn && titleBtn.tagName === "BUTTON") titleBtn.setAttribute("aria-pressed", String(sel));
   });
   // gallery items
   if (COVER_ART_ENABLED) {
