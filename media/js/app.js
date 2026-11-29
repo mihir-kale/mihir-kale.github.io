@@ -259,7 +259,6 @@ function createArticleItem(article) {
     : el("span", "media-title", label);
   line.append(title);
   if (article.source) line.append(el("span", "entry-meta", article.source));
-  addReviewMarker(line, article.microreview);
   row.append(line);
   return row;
 }
