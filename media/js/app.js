@@ -479,8 +479,20 @@ function renderStream() {
   if (!stream) return;
   const query = state.query.trim().toLowerCase();
   const seen = new Set();
-  const articles = state.articles.concat(state.items
-    .filter(item => item.source === "feed" && effectiveList(item) !== "recommend")
+  const feedItems = state.items.filter(item => item.source === "feed" && effectiveList(item) !== "recommend");
+  const latestPodcasts = new Map();
+  for (const item of feedItems) {
+    if (item.mediaType !== "podcast") continue;
+    const key = (item.creator || item.tags?.[0] || item.id).trim().toLowerCase();
+    const previous = latestPodcasts.get(key);
+    const published = Date.parse(item.publishedAt || item.consumed || "") || 0;
+    const previousPublished = previous ? Date.parse(previous.publishedAt || previous.consumed || "") || 0 : -Infinity;
+    if (!previous || published > previousPublished) latestPodcasts.set(key, item);
+  }
+  const latestIds = new Set([...latestPodcasts.values()].map(item => item.id));
+  const podcastSources = new Set(feedItems.filter(item => item.mediaType === "podcast").map(item => item.creator.trim().toLowerCase()).filter(Boolean));
+  const articles = state.articles.filter(article => !podcastSources.has((article.source || "").trim().toLowerCase())).concat(feedItems
+    .filter(item => item.mediaType !== "podcast" || latestIds.has(item.id))
     .map(item => ({ id: item.id, title: item.title, source: item.creator, url: item.url })));
   stream.replaceChildren();
   for (const article of articles) {
