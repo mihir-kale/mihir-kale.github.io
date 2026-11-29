@@ -503,7 +503,7 @@ function renderStream() {
   const articles = state.articles.filter(article => !podcastSources.has((article.source || "").trim().toLowerCase())).concat(feedItems
     .filter(item => item.mediaType !== "podcast" || latestIds.has(item.id))
     .map(item => ({ id: item.id, title: item.title, source: item.creator, url: item.url })));
-  stream.replaceChildren();
+  const visible = [];
   for (const article of articles) {
     if (state.dismissed.has(article.id) || !matchesArticle(article, query) || isPromotionalTitle(article.title)) continue;
     const key = article.url || article.title;
@@ -513,9 +513,69 @@ function renderStream() {
     if (count >= 3) continue;
     seen.add(key);
     publicationCounts.set(publication, count + 1);
-    stream.append(createArticleItem(article));
+    visible.push(article);
   }
-  if (!stream.children.length) stream.append(el("p", "empty-msg", "nothing here yet"));
+  const signature = JSON.stringify(visible.map(a => [a.id, a.title, a.source, a.url]));
+  if (stream.dataset.signature === signature) return;
+  stream.dataset.signature = signature;
+  const list = el("div", "stream-ticker-list");
+  for (const article of visible) list.append(createArticleItem(article));
+  if (!visible.length) list.append(el("p", "empty-msg", "nothing here yet"));
+  stream.replaceChildren(list);
+  stream.scrollTop = 0;
+}
+
+// Keep the source list intact and use a non-tabbable visual repeat for a seamless loop.
+function setupStreamTicker(entries) {
+  const pause = document.getElementById("streamPause");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const mobile = window.matchMedia("(max-width: 640px)");
+  let manualPause = false, hovered = false, last = 0, carry = 0;
+  let list = null, clone = null;
+  entries.addEventListener("pointerenter", () => { hovered = true; });
+  entries.addEventListener("pointerleave", () => { hovered = false; });
+  if (pause) pause.addEventListener("click", () => {
+    manualPause = !manualPause;
+    pause.textContent = manualPause ? "play" : "pause";
+    pause.setAttribute("aria-pressed", String(manualPause));
+  });
+  function tick(now) {
+    const dt = last ? Math.min(now - last, 50) : 0;
+    last = now;
+    const original = entries.querySelector(".stream-ticker-list:not(.stream-ticker-copy)");
+    if (original !== list) {
+      list = original;
+      clone = null;
+      carry = 0;
+    }
+    const height = list ? list.offsetHeight : 0;
+    const enabled = !entries.hidden && !reduced.matches && !mobile.matches &&
+      entries.clientHeight > 0 && height > entries.clientHeight + 1;
+    if (pause) pause.hidden = !enabled;
+    if (enabled && !clone) {
+      clone = list.cloneNode(true);
+      clone.classList.add("stream-ticker-copy");
+      clone.setAttribute("aria-hidden", "true");
+      clone.querySelectorAll("a, button, input, [tabindex]").forEach(node => node.tabIndex = -1);
+      entries.append(clone);
+    } else if (!enabled && clone) {
+      if (height && entries.scrollTop >= height) entries.scrollTop %= height;
+      clone.remove();
+      clone = null;
+      carry = 0;
+    }
+    if (enabled && !manualPause && !hovered && !entries.matches(":focus-within") && !document.hidden) {
+      // Slow upward drift; fractional pixels accumulate for smooth motion.
+      carry += dt * 0.022;
+      const step = Math.floor(carry);
+      if (step) {
+        carry -= step;
+        entries.scrollTop = (entries.scrollTop + step) % height;
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
 }
 
 function setupStream() {
@@ -539,6 +599,7 @@ function setupStream() {
     try { localStorage.setItem("media:stream:collapsed", String(collapsed)); } catch {}
   });
   apply();
+  setupStreamTicker(entries);
 }
 
 function renderAll() {
