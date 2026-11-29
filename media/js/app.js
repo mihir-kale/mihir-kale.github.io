@@ -237,11 +237,13 @@ function createArticleItem(article) {
 function renderIndex(items) {
   indexScroll.replaceChildren();
 
-  indexScroll.append(el("h2", "section-heading", "currently"));
-  if (LIVE_LISTENING) indexScroll.append(nowPlayingNode());
+  const currentSection = el("section", "media-type-section current-section");
+  currentSection.append(el("h2", "media-type-heading", "currently"));
+  if (LIVE_LISTENING) currentSection.append(nowPlayingNode());
   const current = currentItems();
-  for (const item of current) indexScroll.append(createCurrentEntry(item));
-  if (!LIVE_LISTENING && !current.length) indexScroll.append(el("p", "empty-msg", "nothing here yet"));
+  for (const item of current) currentSection.append(createCurrentEntry(item));
+  if (!LIVE_LISTENING && !current.length) currentSection.append(el("p", "empty-msg", "nothing here yet"));
+  indexScroll.append(currentSection);
 
   const favorites = groupedByMedium("recommend");
   const shelf = groupedByMedium("shelf");
