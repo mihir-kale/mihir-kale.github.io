@@ -16,7 +16,7 @@
       if (localStorage.getItem("media:theme:v1") === "dark") document.documentElement.setAttribute("data-theme", "dark");
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261129q">
+  <link rel="stylesheet" href="styles.css?v=20261129r">
 </head>
 <body>
 
@@ -25,12 +25,20 @@
     <section class="index-panel" id="indexPanel" aria-label="Media archive">
       <div class="index-scroll" id="indexScroll"></div>
     </section>
-    <aside class="stream-panel" id="streamPanel" aria-label="stream of consumption">
+    <aside class="stream-panel" id="streamPanel" aria-label="sidebar">
       <h2 class="media-type-heading">
         <button class="stream-toggle media-type-heading" type="button" id="streamToggle" aria-expanded="true" aria-controls="streamEntries">stream of consumption <span class="stream-chevron" aria-hidden="true">−</span></button>
       </h2>
       <button class="stream-pause" id="streamPause" type="button" aria-pressed="false" hidden>pause</button>
       <div class="stream-entries" id="streamEntries"></div>
+      <details class="wall-section" id="consciousnessPanel">
+        <summary class="media-type-heading wall-summary">stream of consciousness</summary>
+        <div class="wall-content" id="consciousnessEntries"></div>
+      </details>
+      <details class="wall-section" id="aboutPanel">
+        <summary class="media-type-heading wall-summary">about</summary>
+        <div class="wall-content" id="aboutContent"></div>
+      </details>
     </aside>
   </main>
 
