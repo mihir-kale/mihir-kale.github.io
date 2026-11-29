@@ -1077,3 +1077,10 @@ button.review-marker:hover { text-decoration: underline; }
 .wall-section[open] .wall-summary { margin-bottom: 10px; }
 .wall-content { color: var(--ink-soft); font-size: 12px; line-height: 1.5; max-height: 30vh; overflow-y: auto; }
 .stream-panel.is-collapsed .wall-section { display: none; }
+
+/* Match the sidebar's plus/minus disclosure indicators. */
+.recommendation-summary { list-style: none; }
+.recommendation-summary::-webkit-details-marker { display: none; }
+.recommendation-summary::marker { content: ""; }
+.recommendation-summary::before { content: "+"; display: inline-block; width: 1.2em; }
+.recommendation-disclosure[open] > .recommendation-summary::before { content: "−"; }
