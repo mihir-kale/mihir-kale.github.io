@@ -1026,3 +1026,19 @@ button.review-marker:hover { text-decoration: underline; }
   overflow-wrap: anywhere;
 }
 .microreview[hidden] { display: none; }
+
+/* Stream ticker: preserve a manually scrollable viewport and accessible pause. */
+.stream-ticker-list { display: flow-root; }
+.stream-pause {
+  align-self: center;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+  margin: 0 0 8px;
+  padding: 2px 8px;
+}
+.stream-pause:hover { color: var(--ink); }
+.stream-pause[hidden], .stream-panel.is-collapsed .stream-pause { display: none; }
