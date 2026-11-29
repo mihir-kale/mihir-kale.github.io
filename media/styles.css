@@ -1084,3 +1084,20 @@ button.review-marker:hover { text-decoration: underline; }
 .recommendation-summary::marker { content: ""; }
 .recommendation-summary::before { content: "+"; display: inline-block; width: 1.2em; }
 .recommendation-disclosure[open] > .recommendation-summary::before { content: "−"; }
+
+/* Reserve space for sidebar disclosures before sizing the rolling feed. */
+.media-page { grid-template-rows: minmax(0, 1fr); }
+.stream-panel { height: 100%; overflow: hidden; box-sizing: border-box; }
+.stream-panel > h2, .wall-section { flex-shrink: 0; }
+.stream-entries { flex: 1 1 0; min-height: 0; }
+.wall-section { margin: 0 0 12px; }
+.wall-summary { list-style: none; text-align: left; }
+.wall-summary::-webkit-details-marker { display: none; }
+.wall-summary::marker { content: ""; }
+.wall-summary::before { content: "+"; display: inline-block; width: 1.2em; }
+.wall-section[open] > .wall-summary::before { content: "−"; }
+.wall-content a { text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) {
+  .stream-panel { height: auto; overflow: visible; }
+  .stream-entries { flex: none; }
+}
