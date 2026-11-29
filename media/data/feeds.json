@@ -1,72 +1,480 @@
 [
   {
-    "id": "feed-fb6a4d48857b",
+    "id": "feed-9dd36bb5b335",
     "mediaType": "short-non-fiction",
-    "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+    "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-11-28",
+    "consumed": "2026-11-29",
+    "notes": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
+    "tags": [
+      "wired",
+      "matt-burgess"
+    ],
+    "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-d1932cf6338e",
+    "mediaType": "short-non-fiction",
+    "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday.",
+    "tags": [
+      "wired",
+      "louryn-strampe"
+    ],
+    "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-e798261acbba",
+    "mediaType": "short-non-fiction",
+    "title": "Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
+    "tags": [
+      "the-new-york-times",
+      "troy-closson"
+    ],
+    "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-fb6a4d48857b",
+    "mediaType": "short-non-fiction",
+    "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
     "notes": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
     "tags": [
       "wired",
       "simon-hill"
     ],
-    "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+    "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-b9289e7e3cc3",
+    "id": "feed-d7379a0c833e",
     "mediaType": "short-non-fiction",
-    "title": "29 Best Black Friday Deals Under $100 (2026)",
+    "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Here are the best Black Friday discounts we’ve found so far on WIRED-tested gear.",
+    "consumed": "2026-11-29",
+    "notes": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
     "tags": [
       "wired",
-      "molly-higgins"
+      "simon-hill"
     ],
-    "url": "https://www.wired.com/story/best-black-friday-deals-under-100-11-28-2026/",
+    "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-246fed287f95",
+    "id": "feed-787e70acd02e",
     "mediaType": "short-non-fiction",
-    "title": "7 Pro Tips to Get More Out of the Google Health App",
+    "title": "Change-Up",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "In his second novel, Chad Harbach shifts his focus from college baseball to the women of Westish College.",
+    "tags": [
+      "the-atlantic",
+      "maggie-doherty"
+    ],
+    "url": "https://www.theatlantic.com/magazine/2027/01/chad-harbach-the-brightness-novel/689414/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-07520e1d1df0",
+    "mediaType": "short-non-fiction",
+    "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
+    "consumed": "2026-11-29",
+    "notes": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
     "tags": [
-      "wired",
-      "david-nield"
+      "wired"
     ],
-    "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+    "url": "https://www.wired.com/live/cyber-monday-live-2026/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-3c0291539054",
+    "id": "feed-167b78e391cf",
     "mediaType": "short-non-fiction",
-    "title": "After Storms and Power Outages, Some Try Thanksgiving Do-Overs",
+    "title": "Donald Trump, Foreign-Policy Intellectual",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "His likeliest heirs would turn “America First” nationalism into something more enduring.",
+    "tags": [
+      "the-atlantic",
+      "idrees-kahloon"
+    ],
+    "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-88e3410b30d3",
+    "mediaType": "short-non-fiction",
+    "title": "Fort",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "A poem",
+    "tags": [
+      "the-atlantic",
+      "leila-greening"
+    ],
+    "url": "https://www.theatlantic.com/books/2026/11/poem-leila-greening-fort/689583/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-29168a93fefc",
+    "mediaType": "short-non-fiction",
+    "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
+    "tags": [
+      "wired",
+      "justin-pot"
+    ],
+    "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-217ed00dea0b",
+    "mediaType": "short-non-fiction",
+    "title": "How Tony Gilroy Wrote “Behemoth!”",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "The creative force behind “Andor” and “Michael Clayton” discusses the intricacies of screenwriting and the making of his long-awaited return to the big screen.",
+    "tags": [
+      "the-new-yorker",
+      "victoria-uren"
+    ],
+    "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-19fe49a0f403",
+    "mediaType": "short-non-fiction",
+    "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
+    "tags": [
+      "wired",
+      "harry-rabinowitz"
+    ],
+    "url": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-131c49605566",
+    "mediaType": "short-non-fiction",
+    "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
+    "tags": [
+      "wired",
+      "paulina-rowi-ska"
+    ],
+    "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-3db9ae75f968",
+    "mediaType": "short-non-fiction",
+    "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
     "creator": "The New York Times",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms. They were rescheduled to Friday, Saturday and beyond.",
+    "consumed": "2026-11-29",
+    "notes": "In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.",
     "tags": [
       "the-new-york-times",
-      "katie-benner-mack-liederman-and-emma-schartz"
+      "ben-sisario"
     ],
-    "url": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html",
+    "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-73979540d879",
+    "mediaType": "short-non-fiction",
+    "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.",
+    "tags": [
+      "the-new-york-times",
+      "jim-farber"
+    ],
+    "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-2919c503bc35",
+    "mediaType": "short-non-fiction",
+    "title": "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.",
+    "tags": [
+      "the-new-york-times",
+      "j-david-goodman-and-laurel-rosenhall"
+    ],
+    "url": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-4fb599b74ba7",
+    "mediaType": "short-non-fiction",
+    "title": "New Forest commoners bid to bolster an ancient way of life",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "With help from the UN, they hope",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/britain/2026/11/29/new-forest-commoners-bid-to-bolster-an-ancient-way-of-life",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-8d756b50680c",
+    "mediaType": "short-non-fiction",
+    "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
+    "tags": [
+      "the-new-york-times",
+      "isabel-kershner"
+    ],
+    "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-80864af44251",
+    "mediaType": "short-non-fiction",
+    "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+    "tags": [
+      "the-new-york-times",
+      "justin-scheck-lynsey-addario-arlette-bashizi-adam-ferguson-and-federico-rios"
+    ],
+    "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-aaaa49f6895c",
+    "mediaType": "short-non-fiction",
+    "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "A fight is escalating over the direction of the political movement that President Trump started.",
+    "tags": [
+      "the-new-york-times",
+      "tim-balk"
+    ],
+    "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-951d0db5c640",
+    "mediaType": "short-non-fiction",
+    "title": "Taiwan’s ruling party gains ground in local elections",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "And a reverse for the opposition, which favours closer links with China",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-7c56f30e6ea4",
+    "mediaType": "short-non-fiction",
+    "title": "The first skirmish over the Democrats’ future",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Chris Van Hollen’s challenge to Chuck Schumer is about more than who leads the Senate",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-88bd42709e4b",
+    "mediaType": "short-non-fiction",
+    "title": "The Romanisation of Hindi",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Language is an emotional issue. Script is mostly about convenience",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-18fdd3b291ca",
+    "mediaType": "short-non-fiction",
+    "title": "The Tragedy of Prediction Markets",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Economists expected the wisdom of crowds to be accurate—and to make the world a better place. They were only half right.",
+    "tags": [
+      "the-atlantic",
+      "marc-novicoff"
+    ],
+    "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-6592eba5bce7",
+    "mediaType": "short-non-fiction",
+    "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
+    "tags": [
+      "the-new-york-times",
+      "jason-horowitz-and-carlos-barrag-n"
+    ],
+    "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-c57088b912cd",
+    "mediaType": "short-non-fiction",
+    "title": "Why El Niño spells famine for the Horn of Africa",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "Climate, conflict and callousness are pushing the region towards disaster",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-dc509c757c34",
+    "mediaType": "short-non-fiction",
+    "title": "Why Have Kids?",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-11-29",
+    "notes": "The philosopher Anastasia Berg argues that declining fertility rates indicate a failure to believe in the future.",
+    "tags": [
+      "the-atlantic",
+      "david-brooks"
+    ],
+    "url": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -84,42 +492,6 @@
       "the-economist"
     ],
     "url": "https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-d7379a0c833e",
-    "mediaType": "short-non-fiction",
-    "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-    "tags": [
-      "wired",
-      "simon-hill"
-    ],
-    "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-28-2026/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-f3adeafc29d2",
-    "mediaType": "short-non-fiction",
-    "title": "Best Dyson Vacuum Black Friday Deals (2026): Up to $400 Off",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "If a Dyson vacuum is on yours (or a loved one’s) Christmas list, Black Friday is the best time to shop.",
-    "tags": [
-      "wired",
-      "nena-farrell"
-    ],
-    "url": "https://www.wired.com/story/best-black-friday-dyson-vacuum-deals-11-28-2026/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -160,42 +532,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-b1660aa43e22",
-    "mediaType": "short-non-fiction",
-    "title": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Although it remains within the realm of theoretical physics, a new study hints at a parallel chemistry that would force us to rethink how we organize the fundamental components of the universe.",
-    "tags": [
-      "wired",
-      "jorge-garay"
-    ],
-    "url": "https://www.wired.com/story/dark-matter-might-have-its-own-periodic-table-of-invisible-particles/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-1d86e2e1226e",
-    "mediaType": "short-non-fiction",
-    "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
-    "tags": [
-      "the-new-york-times",
-      "raja-abdulrahim"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-898b3755f999",
     "mediaType": "short-non-fiction",
     "title": "How Trump Is Shifting America’s Alliances",
@@ -214,60 +550,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-1f598885a341",
-    "mediaType": "short-non-fiction",
-    "title": "I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "The SS guards weren’t monsters. They were human. That’s worse.",
-    "tags": [
-      "the-new-york-times",
-      "irene-weiss"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-5cfd8ce4d263",
-    "mediaType": "short-non-fiction",
-    "title": "Maybe She’s Born With It. Maybe It’s Aura Farming.",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Online, charisma is something that can be optimized—and lost.",
-    "tags": [
-      "the-atlantic",
-      "valerie-trapp"
-    ],
-    "url": "https://www.theatlantic.com/culture/2026/11/aura-farming-modern-cool/689472/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-a872f6cac668",
-    "mediaType": "short-non-fiction",
-    "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
-    "tags": [
-      "the-new-york-times",
-      "lulu-garcia-navarro"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-29a1aea7a108",
     "mediaType": "short-non-fiction",
     "title": "Plot Twist newsletter: What the year’s best books (and bestsellers) reveal",
@@ -280,78 +562,6 @@
       "the-economist"
     ],
     "url": "https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-0b6026141c55",
-    "mediaType": "short-non-fiction",
-    "title": "Retail Therapy",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "It’s holiday shopping season. Do not panic.",
-    "tags": [
-      "the-new-york-times",
-      "melissa-kirsch"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-060c3f097ac3",
-    "mediaType": "short-non-fiction",
-    "title": "Swift Saw the Secrets of Space Before Falling to Earth",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
-    "tags": [
-      "wired",
-      "ritsuko-kawai"
-    ],
-    "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-9f1509c1c7ed",
-    "mediaType": "short-non-fiction",
-    "title": "The Best Hatch Black Friday Deals (2026)",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
-    "tags": [
-      "wired",
-      "boutayna-chokrane"
-    ],
-    "url": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-43d70fa1d3e4",
-    "mediaType": "short-non-fiction",
-    "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
-    "tags": [
-      "the-atlantic",
-      "edward-williams"
-    ],
-    "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -375,24 +585,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-4026caee2d2d",
-    "mediaType": "short-non-fiction",
-    "title": "The Houthis Are the Future of Warfare",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "The fate of the Saudis holds lessons for the U.S.",
-    "tags": [
-      "the-atlantic",
-      "phillips-payson-o-brien"
-    ],
-    "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-341e335a564d",
     "mediaType": "short-non-fiction",
     "title": "This Winter’s Forecast Could Get Very Weird",
@@ -406,60 +598,6 @@
       "nora-lowe"
     ],
     "url": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-fd63397e7d6f",
-    "mediaType": "short-non-fiction",
-    "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.",
-    "tags": [
-      "the-new-york-times",
-      "jason-deparle-and-emily-kask"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-c9c12734116b",
-    "mediaType": "short-non-fiction",
-    "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-    "tags": [
-      "the-new-york-times",
-      "marc-santora"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-a58bdea1f7e1",
-    "mediaType": "short-non-fiction",
-    "title": "What the World’s Richest Man Did to the World’s Poorest Children",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-28",
-    "notes": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
-    "tags": [
-      "the-new-york-times",
-      "nicholas-kristof"
-    ],
-    "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -501,59 +639,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-d5e52f2a4c4b",
-    "mediaType": "short-non-fiction",
-    "title": "Daily Cartoon: Friday, November 27th",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "A drawing that riffs on the latest news and happenings.",
-    "tags": [
-      "the-new-yorker",
-      "e-s-glenn"
-    ],
-    "url": "https://www.newyorker.com/cartoons/daily-cartoon/friday-november-27th-cant-crack",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-84ed05755632",
-    "mediaType": "short-non-fiction",
-    "title": "How much cardio exercise is too much?",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "Overdoing it can affect your heart, but doesn’t seem to kill you",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-7e91ae105d67",
-    "mediaType": "short-non-fiction",
-    "title": "Jared Kushner’s Strategic Pixie Dust",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "Deterrence is the by-product of the will and ability to fight—not a substitute for those qualities.",
-    "tags": [
-      "the-atlantic",
-      "eliot-a-cohen"
-    ],
-    "url": "https://www.theatlantic.com/ideas/2026/11/kushner-ukraine/689599/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-fe5ee9d3cf11",
     "mediaType": "short-non-fiction",
     "title": "Jennifer Wilson on Disinheritance",
@@ -583,41 +668,6 @@
       "the-new-yorker"
     ],
     "url": "https://www.newyorker.com/podcast/the-new-yorker-radio-hour/john-goodman-on-roseanne-the-coen-brothers-and-digger",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-2b786dc6ad35",
-    "mediaType": "short-non-fiction",
-    "title": "The Economist is hiring a Senior Producer, Narrative Podcasts",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "Join our podcasts team",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/britain/2026/11/27/the-economist-is-hiring-a-senior-producer-narrative-podcasts",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-14a2fe6886d0",
-    "mediaType": "short-non-fiction",
-    "title": "The Good Old Days of American Spy Movies and TV",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "The heyday of pop-spy mania is well worth revisiting.",
-    "tags": [
-      "the-atlantic",
-      "tom-nichols"
-    ],
-    "url": "https://www.theatlantic.com/newsletters/2026/11/old-new-spy-movies-tv/689594/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -654,57 +704,6 @@
       "stephania-taladrid"
     ],
     "url": "https://www.newyorker.com/news/the-lede/the-new-latino-establishment",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-046264438291",
-    "mediaType": "short-non-fiction",
-    "title": "The state of American conservatism",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "Our weekly podcast on America. This week, a conversation with conservative thinker Yuval Levin",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/podcasts/2026/11/27/the-state-of-american-conservatism",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-d01120f5a7aa",
-    "mediaType": "short-non-fiction",
-    "title": "The War Room newsletter: The best armies in history",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "Richard Cockett, one of our senior editors, makes a short list of the best fighting forces in history",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-2e6794e07ea1",
-    "mediaType": "short-non-fiction",
-    "title": "What to watch this week",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-11-27",
-    "notes": "Our list offers alluring protagonists, from stuntmen to satirists",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/culture/2026/11/27/what-to-watch-this-week",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
