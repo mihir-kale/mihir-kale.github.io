@@ -281,7 +281,68 @@ const indexMasonryObserver = new ResizeObserver((entries) => {
   for (const entry of entries) sizeIndexSection(entry.target);
 });
 
+// Keep the form node across archive refreshes so typing and focus are preserved.
+let recommendationCell;
+function buildRecommendationCell() {
+  if (recommendationCell) return recommendationCell;
+  const section = el("section", "media-type-section recommendation-section");
+  section.append(el("h2", "media-type-heading", "recommend me something"));
+  const form = el("form", "recommendation-form");
+  const author = el("input", "recommendation-input");
+  author.type = "text"; author.placeholder = "author"; author.maxLength = 200;
+  author.setAttribute("aria-label", "author");
+  const title = el("input", "recommendation-input");
+  title.type = "text"; title.placeholder = "title"; title.maxLength = 200;
+  title.setAttribute("aria-label", "title");
+  const category = el("select", "recommendation-input");
+  category.required = true;
+  category.setAttribute("aria-label", "category");
+  const prompt = el("option", null, "category");
+  prompt.value = ""; prompt.disabled = true; prompt.selected = true;
+  category.append(prompt);
+  for (const type of MEDIA_TYPES) {
+    const option = el("option", null, TYPE_LABELS[type].toLowerCase());
+    option.value = type; category.append(option);
+  }
+  const send = el("button", "recommendation-send", "send");
+  send.type = "submit";
+  const status = el("p", "recommendation-status");
+  status.setAttribute("role", "status");
+  form.append(author, title, category, send, status);
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    const a = author.value.trim(), t = title.value.trim();
+    if (!MEDIA_TYPES.includes(category.value) || (!a && !t)) {
+      status.textContent = "choose a category and enter an author or title";
+      return;
+    }
+    send.disabled = true;
+    status.textContent = "sending…";
+    try {
+      // Existing inbox requires a nonempty title; author-only suggestions use
+      // the author as the display title, with the original author in notes.
+      const response = await fetch(REST + "/media_suggestions", {
+        method: "POST",
+        headers: { ...WRITE_HEADERS, Prefer: "return=minimal" },
+        body: JSON.stringify({ media_type: category.value, title: t || a,
+          notes: a ? "author: " + a + (t ? "" : " (author-only recommendation)") : null })
+      });
+      if (!response.ok) throw new Error("submission failed");
+      form.reset();
+      status.textContent = "sent — thank you!";
+    } catch {
+      status.textContent = "could not send; please try again";
+    } finally {
+      send.disabled = false;
+    }
+  });
+  section.append(form);
+  recommendationCell = section;
+  return section;
+}
+
 function renderIndex(items) {
+  const focused = recommendationCell?.contains(document.activeElement) ? document.activeElement : null;
   indexMasonryObserver.disconnect();
   indexScroll.replaceChildren();
 
@@ -311,7 +372,8 @@ function renderIndex(items) {
     for (const value of reviewedItems) section.append(createEntry(value.item));
     indexScroll.append(section);
   }
-  if (!groups.length) indexScroll.append(el("p", "empty-msg", "No works found."));
+  indexScroll.append(buildRecommendationCell());
+  if (focused) focused.focus({ preventScroll: true });
   for (const section of indexScroll.children) {
     sizeIndexSection(section);
     indexMasonryObserver.observe(section);
