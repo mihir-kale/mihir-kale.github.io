@@ -1,7 +1,7 @@
 import { isPromotionalTitle, loadArticles, loadEntries, loadFeeds, loadMarks, loadSuggestions, saveEntry, deleteEntry, normalizeItem, SUPABASE_URL, SUPABASE_ANON_KEY, LASTFM_USERNAME, MEDIA_TYPES, TYPE_LABELS, GROUP_LABELS, MEDIA_TYPE_TO_GROUP, LISTS, LIST_LABELS, TOGGLE_LISTS, COVER_TYPES } from "./data.js?v=20261129n";
 import { resolveCover } from "./covers.js?v=20261128j";
 import { signIn, signOut, getSession } from "./auth.js?v=20261128j";
-import { loadNowPlaying } from "./lastfm.js?v=20261128j";
+import { loadNowPlaying } from "./lastfm.js?v=20261129ab";
 
 // Cover art is disabled for now. The resolver and gallery/masonry code below
 // are retained but never run.
@@ -174,6 +174,16 @@ function externalLink(className, text, href) {
   return link;
 }
 
+function listeningTime(track) {
+  if (track.playing) return "right now";
+  if (!track.playedAt) return "";
+  const minutes = Math.max(0, Math.floor((Date.now() - track.playedAt) / 60000));
+  if (minutes === 0) return "just now";
+  if (minutes < 60) return minutes + (minutes === 1 ? " minute ago" : " minutes ago");
+  const hours = Math.floor(minutes / 60);
+  return hours + (hours === 1 ? " hour ago" : " hours ago");
+}
+
 function nowPlayingNode() {
   const line = el("div", "entry-line now-line");
   const track = state.nowPlaying;
@@ -184,7 +194,19 @@ function nowPlayingNode() {
     const title = isHttpUrl(track.url)
       ? externalLink("media-title now-title", label, track.url)
       : el("span", "media-title now-title", label);
-    line.append(title, externalLink("entry-meta now-source", "music", profileUrl));
+    const time = listeningTime(track);
+    const meta = externalLink("entry-meta now-source", "music", profileUrl);
+    if (time) {
+      meta.replaceChildren();
+      meta.setAttribute("aria-label", "music, " + time);
+      const flip = el("span", "music-flip");
+      const music = el("span", "music-flip-label", "music");
+      const timing = el("span", "music-flip-time", time);
+      flip.setAttribute("aria-hidden", "true");
+      flip.append(music, timing);
+      meta.append(flip);
+    }
+    line.append(title, meta);
   } else {
     line.append(externalLink("media-title now-title now-link", "last.fm", profileUrl), el("span", "entry-meta", "music"));
   }
