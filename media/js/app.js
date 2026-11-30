@@ -301,9 +301,11 @@ function buildRecommendationCell() {
   const prompt = el("option", null, "category");
   prompt.value = ""; prompt.disabled = true; prompt.selected = true;
   category.append(prompt);
-  for (const type of MEDIA_TYPES) {
-    const option = el("option", null, TYPE_LABELS[type].toLowerCase());
-    option.value = type; category.append(option);
+  // Use the visible archive groups, retaining compatible inbox storage types.
+  const suggestionTypes = { books: "fiction", essays: "short-non-fiction", movies: "film", music: "album", podcasts: "podcast" };
+  for (const group of GROUP_ORDER) {
+    const option = el("option", null, GROUP_LABELS[group].toLowerCase());
+    option.value = group; category.append(option);
   }
   const send = el("button", "recommendation-send", "send");
   send.type = "submit";
@@ -313,7 +315,7 @@ function buildRecommendationCell() {
   form.addEventListener("submit", async event => {
     event.preventDefault();
     const a = author.value.trim(), t = title.value.trim();
-    if (!MEDIA_TYPES.includes(category.value) || (!a && !t)) {
+    if (!GROUP_ORDER.includes(category.value) || (!a && !t)) {
       status.textContent = "choose a category and enter an author or title";
       return;
     }
@@ -325,8 +327,8 @@ function buildRecommendationCell() {
       const response = await fetch(REST + "/media_suggestions", {
         method: "POST",
         headers: { ...WRITE_HEADERS, Prefer: "return=minimal" },
-        body: JSON.stringify({ media_type: category.value, title: t || a,
-          notes: a ? "author: " + a + (t ? "" : " (author-only recommendation)") : null })
+        body: JSON.stringify({ media_type: suggestionTypes[category.value], title: t || a,
+          notes: ["category: " + GROUP_LABELS[category.value].toLowerCase(), a ? "author: " + a + (t ? "" : " (author-only recommendation)") : ""].filter(Boolean).join("\n") })
       });
       if (!response.ok) throw new Error("submission failed");
       form.reset();
