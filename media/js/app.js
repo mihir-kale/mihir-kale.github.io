@@ -345,15 +345,14 @@ function buildRecommendationCell() {
   return section;
 }
 
-// Move the single sidebar node into the archive only on mobile.
+// Move the sidebar to the bottom of the archive only on mobile.
 const mobileWall = window.matchMedia("(max-width: 640px)");
 const wallPanel = document.getElementById("streamPanel");
 const wallPage = document.querySelector(".media-page");
 function placeMobileWall() {
   if (!wallPanel || !wallPage) return;
-  const current = indexScroll.querySelector(".current-section");
-  if (mobileWall.matches && current) {
-    if (current.nextElementSibling !== wallPanel) current.after(wallPanel);
+  if (mobileWall.matches) {
+    if (indexScroll.lastElementChild !== wallPanel) indexScroll.append(wallPanel);
     wallPanel.style.gridRowEnd = "";
   } else if (wallPanel.parentElement !== wallPage) {
     wallPage.append(wallPanel);
