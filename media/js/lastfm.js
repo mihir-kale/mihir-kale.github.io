@@ -30,7 +30,8 @@ export async function loadNowPlaying() {
         if (first && first.name) {
           const artist = first.artist && first.artist["#text"];
           value = {
-            playing: Boolean(first["@attr"] && first["@attr"].nowplaying),
+            playing: String(first["@attr"]?.nowplaying) === "true",
+            playedAt: Number(first.date?.uts) > 0 ? Number(first.date.uts) * 1000 : null,
             name: String(first.name),
             artists: artist ? [String(artist)] : [],
             url: typeof first.url === "string" ? first.url : ""
