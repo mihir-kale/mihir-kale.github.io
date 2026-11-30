@@ -1153,3 +1153,9 @@ button.review-marker:hover { text-decoration: underline; }
 /* Hide scrollbar chrome without disabling scrolling. */
 .media-page, .media-page * { scrollbar-width: none; }
 .media-page::-webkit-scrollbar, .media-page *::-webkit-scrollbar { display: none; }
+
+/* Mobile sidebar labels each occupy their own line. */
+@media (max-width: 640px) {
+  .wall-rail { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 10px; }
+  .wall-tab { width: 100%; text-align: left; }
+}
