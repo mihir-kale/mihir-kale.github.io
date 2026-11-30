@@ -1159,3 +1159,24 @@ button.review-marker:hover { text-decoration: underline; }
   .wall-rail { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 10px; }
   .wall-tab { width: 100%; text-align: left; }
 }
+
+/* Alternate the music medium and the Last.fm listening timestamp in place. */
+.music-flip { display: inline-grid; vertical-align: baseline; }
+.music-flip > span { grid-area: 1 / 1; white-space: nowrap; }
+.music-flip-label { animation: music-label-cycle 8s infinite; }
+.music-flip-time { animation: music-time-cycle 8s infinite; }
+@keyframes music-label-cycle {
+  0%, 43% { opacity: 1; }
+  50%, 93% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes music-time-cycle {
+  0%, 43% { opacity: 0; }
+  50%, 93% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .music-flip-label, .music-flip-time { animation: none; grid-area: auto; }
+  .music-flip { display: inline-flex; gap: .4em; }
+  .music-flip-time::before { content: "· "; }
+}
