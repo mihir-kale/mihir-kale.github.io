@@ -1149,3 +1149,7 @@ button.review-marker:hover { text-decoration: underline; }
   .index-scroll > .stream-panel.is-collapsed { width: 100%; padding: 0; flex: none; }
   .index-scroll .stream-entries { max-height: 55vh; overflow-y: auto; }
 }
+
+/* Hide scrollbar chrome without disabling scrolling. */
+.media-page, .media-page * { scrollbar-width: none; }
+.media-page::-webkit-scrollbar, .media-page *::-webkit-scrollbar { display: none; }
