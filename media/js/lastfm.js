@@ -8,13 +8,7 @@ import { LASTFM_API_KEY, LASTFM_USERNAME } from "./data.js?v=20261128j";
 const ENDPOINT = "https://ws.audioscrobbler.com/2.0/";
 const TTL = 20_000;
 
-const STORAGE_KEY = "media:lastfm:last-track";
-let saved = null;
-try {
-  const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
-  if (parsed?.name) saved = { ...parsed, playing: false };
-} catch {}
-let cache = { at: 0, value: saved };
+let cache = { at: 0, value: null };
 
 export async function loadNowPlaying() {
   if (Date.now() - cache.at < TTL) return cache.value;
@@ -38,7 +32,6 @@ export async function loadNowPlaying() {
           value = {
             playing: String(first["@attr"]?.nowplaying) === "true",
             playedAt: Number(first.date?.uts) > 0 ? Number(first.date.uts) * 1000 : null,
-            observedAt: Date.now(),
             name: String(first.name),
             artists: artist ? [String(artist)] : [],
             url: typeof first.url === "string" ? first.url : ""
@@ -48,11 +41,6 @@ export async function loadNowPlaying() {
     } catch {
       /* offline or rate-limited — stay quiet */
     }
-  }
-  if (value) {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...value, playing: false, playedAt: value.playedAt || value.observedAt })); } catch {}
-  } else if (cache.value) {
-    value = { ...cache.value, playing: false, playedAt: cache.value.playedAt || cache.value.observedAt || null };
   }
   cache = { at: Date.now(), value };
   return value;
