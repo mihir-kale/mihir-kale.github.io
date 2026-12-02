@@ -223,6 +223,19 @@ export async function loadArticles() {
       }))
       .filter((article) => article.title || article.url)
       .filter((article) => !isPromotionalTitle(article.title));
+    // Daily editorial selection is stored separately from the raw RSS feed.
+    try {
+      const response = await fetch("data/curated-stream.json", { cache: "no-cache" });
+      if (response.ok) {
+        const curated = await response.json();
+        const age = Date.now() - Date.parse(curated.generated_at);
+        if (Array.isArray(curated.ids) && age >= 0 && age < 48 * 3600000) {
+          const lookup = new Map(articles.map(article => [article.id, article]));
+          const picked = curated.ids.map(id => lookup.get(id)).filter(Boolean);
+          if (picked.length) return picked.slice(0, SHELF_LIMIT);
+        }
+      }
+    } catch { /* retain ordinary RSS selection if curation is unavailable */ }
     return mixSources(articles);
   } catch (error) {
     console.warn(`articles unavailable (${error.message})`);
