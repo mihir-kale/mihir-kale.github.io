@@ -1,5 +1,219 @@
 [
   {
+    "id": "feed-8e88eba1c1b9",
+    "mediaType": "short-non-fiction",
+    "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.",
+    "tags": [
+      "the-new-york-times",
+      "bayliss-wagner"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-cdde847e714f",
+    "mediaType": "short-non-fiction",
+    "title": "For American Jews, New Israeli Government Brings Both Relief and Dismay",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.",
+    "tags": [
+      "the-new-york-times",
+      "juliet-macur-madison-malone-kircher-and-yair-rosenberg"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-ab43e28edf58",
+    "mediaType": "short-non-fiction",
+    "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.",
+    "tags": [
+      "the-new-york-times",
+      "david-e-sanger"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-37c4483646d7",
+    "mediaType": "short-non-fiction",
+    "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "A trip to Kansas City for the company’s holiday bash gave the author’s mother a chance to see a stage show, pick up limited-edition merchandise and even kiss her TV movie crush.",
+    "tags": [
+      "the-new-york-times",
+      "brooks-barnes-and-david-robert-elliott"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-bd8a284dde61",
+    "mediaType": "short-non-fiction",
+    "title": "Netanyahu Is Out. What Now?",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.",
+    "tags": [
+      "the-new-york-times"
+    ],
+    "url": "https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-19fa54461024",
+    "mediaType": "short-non-fiction",
+    "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.",
+    "tags": [
+      "the-new-york-times",
+      "peter-baker"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-7046ef894c06",
+    "mediaType": "short-non-fiction",
+    "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.",
+    "tags": [
+      "the-new-york-times",
+      "shawn-mccreesh"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-e0900c8ed618",
+    "mediaType": "short-non-fiction",
+    "title": "The Enduring Pop Culture Life of ‘American Pie’",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.",
+    "tags": [
+      "the-new-york-times",
+      "david-browne"
+    ],
+    "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-a53a8863a9a7",
+    "mediaType": "short-non-fiction",
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "tags": [
+      "wired",
+      "louise-matsakis"
+    ],
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-5642898a9ba8",
+    "mediaType": "short-non-fiction",
+    "title": "Trump Lambasts the Declaration of Independence",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-11",
+    "notes": "At an FBI ceremony today, the president fundamentally rejected a central tenet of America’s founding.",
+    "tags": [
+      "the-atlantic",
+      "david-a-graham"
+    ],
+    "url": "https://www.theatlantic.com/newsletters/2026/12/trump-fbi-commencement-men-created-equal/689752/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-73e83b0fc989",
+    "mediaType": "short-non-fiction",
+    "title": "“Much Ado” on the Dance Floor",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Jamie Lloyd’s Shakespeare adaptation is delightfully silly; Suzie Miller’s “Inter Alia” is both frenetic and harrowing.",
+    "tags": [
+      "the-new-yorker",
+      "emily-nussbaum"
+    ],
+    "url": "https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-dfed9622c7c7",
+    "mediaType": "short-non-fiction",
+    "title": "A trip to the home of IKEA",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Our podcast on markets, the economy and business. This week, we take a long sheet of paper, a tiny pencil and get lost in the flat-pack furniture business",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
     "id": "feed-baea5e8232ab",
     "mediaType": "short-non-fiction",
     "title": "Adam Hamilton on a Different Kind of Christian Politics",
@@ -17,694 +231,479 @@
     "source": "feed"
   },
   {
-    "id": "feed-ee088f377130",
+    "id": "feed-6cf9c12c9bad",
     "mediaType": "short-non-fiction",
-    "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
-    "tags": [
-      "the-new-york-times",
-      "colby-smith"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-bdf42911a276",
-    "mediaType": "short-non-fiction",
-    "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.",
-    "tags": [
-      "the-new-york-times",
-      "catie-edmondson"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-c94f4c96544b",
-    "mediaType": "short-non-fiction",
-    "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
-    "tags": [
-      "the-new-york-times",
-      "jack-ewing"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-b9468aa74a7e",
-    "mediaType": "short-non-fiction",
-    "title": "Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.",
-    "tags": [
-      "the-new-york-times",
-      "charlie-savage"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-478a00f10abe",
-    "mediaType": "short-non-fiction",
-    "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.",
-    "tags": [
-      "the-new-york-times",
-      "edward-wong"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-c43d107e9ede",
-    "mediaType": "short-non-fiction",
-    "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.",
-    "tags": [
-      "the-new-york-times",
-      "michael-c-bender"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-7b965a1cde08",
-    "mediaType": "short-non-fiction",
-    "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.",
-    "tags": [
-      "the-new-york-times",
-      "coral-davenport-and-rebecca-davis-o-brien"
-    ],
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-858716889967",
-    "mediaType": "short-non-fiction",
-    "title": "Wall Street Won’t Sleep",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-10",
-    "notes": "The New York Stock Exchange and Nasdaq are now trading 23 hours a day, five days a week. The new hours pose risks for both traders and companies.",
-    "tags": [
-      "the-atlantic",
-      "will-gottsegen"
-    ],
-    "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-8182da223032",
-    "mediaType": "short-non-fiction",
-    "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
+    "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+    "consumed": "2026-12-10",
+    "notes": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
     "tags": [
       "wired",
-      "angela-watercutter"
+      "reece-rogers"
     ],
-    "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+    "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-2e169009f167",
+    "id": "feed-c64574760830",
     "mediaType": "short-non-fiction",
-    "title": "A Security Researcher Broke Claude With Beyoncé Lyrics",
+    "title": "America Wasn’t Always Divided by Red vs. Blue",
     "creator": "The Atlantic",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "An AI jailbreaker raises questions about a “landmark” legal decision.",
+    "consumed": "2026-12-10",
+    "notes": "The color-coding of the country’s political factions is a relatively recent invention.",
     "tags": [
       "the-atlantic",
-      "alex-reisner"
+      "jake-lundberg"
     ],
-    "url": "https://www.theatlantic.com/technology/2026/12/jailbreaker-ai-copyright-beyonce-lyrics/689677/?utm_source=feed",
+    "url": "https://www.theatlantic.com/newsletters/2026/12/america-red-vs-blue-history/689751/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-6e6bd00870a7",
+    "id": "feed-e5f1524664f4",
     "mediaType": "short-non-fiction",
-    "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-    "tags": [
-      "wired",
-      "christopher-null"
-    ],
-    "url": "https://www.wired.com/review/amazon-bee-eclipse/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-5f66920e6d37",
-    "mediaType": "short-non-fiction",
-    "title": "America needs more Buffett, less bitcoin",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The case for financial paternalism",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-0cc28f6112f3",
-    "mediaType": "short-non-fiction",
-    "title": "America’s packaging giant is back in its box",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "International Paper’s decision to focus on its home market is a sensible one",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-2a689cd0c1df",
-    "mediaType": "short-non-fiction",
-    "title": "An Impressively Audacious Holiday Blockbuster",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Dune: Part Three is an at-times confounding drama on an epic scale.",
-    "tags": [
-      "the-atlantic",
-      "david-sims"
-    ],
-    "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-1210f478fe3b",
-    "mediaType": "short-non-fiction",
-    "title": "British AI has benefited from Brexit",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "But that alone is not enough",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/britain/2026/12/09/british-ai-has-benefited-from-brexit",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-e355e34e322c",
-    "mediaType": "short-non-fiction",
-    "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "China may not be the only risky source of strategic metals",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-d82f78f81240",
-    "mediaType": "short-non-fiction",
-    "title": "Does Doja Cat Want to Be Popular or Polarizing?",
+    "title": "Daily Cartoon: Thursday, December 10th",
     "creator": "The New Yorker",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The singer and rapper is one of pop’s great misfits, always toying with the question of who she is.",
+    "consumed": "2026-12-10",
+    "notes": "A drawing that riffs on the latest news and happenings.",
     "tags": [
       "the-new-yorker",
-      "kelefa-sanneh"
+      "lars-kenseth"
     ],
-    "url": "https://www.newyorker.com/magazine/2026/12/21/doja-cat-music-review",
+    "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-10th-cant-catch-me",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-33a8bba4e9e2",
+    "id": "feed-bf172eaea4c4",
     "mediaType": "short-non-fiction",
-    "title": "He Changed Batman—And Comic Books—Forever",
+    "title": "Economic data, commodities and markets",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/economic-and-financial-indicators/2026/12/10/economic-data-commodities-and-markets",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-7b434bae5ba1",
+    "mediaType": "short-non-fiction",
+    "title": "Essential India newsletter: What ails Indian aviation?",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Leo Mirani, our Ashoka columnist, on why passenger numbers are dropping and ticket prices rising",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-f40cb09ee07e",
+    "mediaType": "short-non-fiction",
+    "title": "Horns on a Cosmic Cloud",
     "creator": "The Atlantic",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Frank Miller’s radical take on recognizable superheroes made a permanent mark on American culture.",
+    "consumed": "2026-12-10",
+    "notes": "Day 10 of the 2026 Space Telescope Advent Calendar",
     "tags": [
       "the-atlantic",
-      "douglas-wolk"
+      "alan-taylor"
     ],
-    "url": "https://www.theatlantic.com/culture/2026/12/frank-miller-obituary-influence-batman/689723/?utm_source=feed",
+    "url": "https://www.theatlantic.com/photography/2026/12/day-10-2026-space-telescope-advent-calendar-horns-cosmic-cloud/689633/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-e458dd8f4998",
+    "id": "feed-0c077d727d0b",
     "mediaType": "short-non-fiction",
-    "title": "How I Would Make Girls’ Sports Fair",
+    "title": "In “The Body,” Femininity is a Religion",
     "creator": "The New Yorker",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "All uniforms must be uniform. It’s right there in the name. Same shoes, same sports bra (same cup size), same amount of chafing.",
+    "consumed": "2026-12-10",
+    "notes": "The Netflix series combines elements of “The Crucible” and “Mean Girls” to explore the tyrannies and pleasures of teen girlhood.",
     "tags": [
-      "the-new-yorker",
-      "nikki-palumbo"
+      "the-new-yorker"
     ],
-    "url": "https://www.newyorker.com/humor/shouts-murmurs/how-i-would-make-girls-sports-fair",
+    "url": "https://www.newyorker.com/podcast/critics-at-large/in-the-body-femininity-is-a-religion",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-3dd3ebed9b6b",
+    "id": "feed-9313d0e2a931",
     "mediaType": "short-non-fiction",
-    "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+    "title": "Is Nvidia Too Big to Fail?",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information.",
+    "consumed": "2026-12-10",
+    "notes": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+    "tags": [
+      "wired",
+      "brian-barrett-zo-schiffer-manisha-krishnan"
+    ],
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-18bbdef2ba14",
+    "mediaType": "short-non-fiction",
+    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
     "tags": [
       "wired",
       "hugo-lowell"
     ],
-    "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-da2a984c69c7",
+    "id": "feed-cd72d5055a8d",
     "mediaType": "short-non-fiction",
-    "title": "John Coltrane’s Fearsome Spiritual Journey",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The saxophone hero’s centenary brings a new release of bootlegs that expand and clarify his artistic and philosophical legacy.",
-    "tags": [
-      "the-new-yorker",
-      "richard-brody"
-    ],
-    "url": "https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-a22c2a6e9400",
-    "mediaType": "short-non-fiction",
-    "title": "Latin America’s new right-wing leaders are finding the going tough",
+    "title": "Michael Caine rose from poor boy to star",
     "creator": "The Economist",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Chile’s ultra-conservative president is off to an especially rocky start",
+    "consumed": "2026-12-10",
+    "notes": "Onr of the world’s best-loved actors died on December 1st, aged 93",
     "tags": [
       "the-economist"
     ],
-    "url": "https://www.economist.com/the-americas/2026/12/09/latin-americas-new-right-wing-leaders-are-finding-the-going-tough",
+    "url": "https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-a46f14b14c26",
+    "id": "feed-6469d10cbb2d",
     "mediaType": "short-non-fiction",
-    "title": "Nan Goldin’s “Ballad of Sexual Dependency” Documented and Seduced",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Decades before the creation of the Instagram feed, there was Goldin’s slide show—a groundbreaking, unfiltered stream of private life.",
-    "tags": [
-      "the-new-yorker",
-      "naomi-fry"
-    ],
-    "url": "https://www.newyorker.com/culture/touchstones/nan-goldins-ballad-of-sexual-dependency",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-74f84d4a4f65",
-    "mediaType": "short-non-fiction",
-    "title": "NASA’s new pictures are as important as they are beautiful",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Data from a new telescope will be one of the great astronomical resources",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-b3576cdc2f9e",
-    "mediaType": "short-non-fiction",
-    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-    "tags": [
-      "wired",
-      "caroline-haskins-paresh-dave"
-    ],
-    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-fe4519b925ce",
-    "mediaType": "short-non-fiction",
-    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-    "tags": [
-      "wired",
-      "molly-taft"
-    ],
-    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-2eb477ad0f74",
-    "mediaType": "short-non-fiction",
-    "title": "People prefer films that mirror their personalities",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Romcom fans come out well",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/science-and-technology/2026/12/09/people-prefer-films-that-mirror-their-personalities",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-2ab84ee4e567",
-    "mediaType": "short-non-fiction",
-    "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
-    "tags": [
-      "wired",
-      "kate-knibbs"
-    ],
-    "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-3cd528a8182e",
-    "mediaType": "short-non-fiction",
-    "title": "Should America steal technology from foreign firms?",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Its spooks are gathering intelligence to help its businesses compete with China",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-89d176554d19",
-    "mediaType": "short-non-fiction",
-    "title": "The Best Books of 2026",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The New Yorker’s editors and critics choose the essential reads in fiction, poetry, and nonfiction of 2026.",
-    "tags": [
-      "the-new-yorker"
-    ],
-    "url": "https://www.newyorker.com/best-books-2026",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-ff8e874e358d",
-    "mediaType": "short-non-fiction",
-    "title": "The Coming AI Jobs Shock",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Erik Brynjolfsson’s optimistic vision for an AI-led economic future",
-    "tags": [
-      "the-atlantic",
-      "david-frum"
-    ],
-    "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-a3c6fbee9b07",
-    "mediaType": "short-non-fiction",
-    "title": "The Fed Stands Alone",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "There’s one institution in the federal government that hasn’t just rolled over for Donald Trump.",
-    "tags": [
-      "the-atlantic",
-      "jonathan-chait"
-    ],
-    "url": "https://www.theatlantic.com/ideas/2026/12/trump-fed-interest-rates/689728/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-79d0e1e7eac5",
-    "mediaType": "short-non-fiction",
-    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+    "consumed": "2026-12-10",
+    "notes": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
     "tags": [
       "wired",
       "will-knight"
     ],
-    "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-ad5c09013128",
+    "id": "feed-43b63df52f53",
     "mediaType": "short-non-fiction",
-    "title": "The Hackers Proving That AI-Safety Guardrails Are a Joke",
-    "creator": "The Atlantic",
+    "title": "The best films of 2026, as picked by The Economist",
+    "creator": "The Economist",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Tricking chatbots into breaking their own rules sometimes just takes a bit of roleplaying.",
+    "consumed": "2026-12-10",
+    "notes": "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year",
     "tags": [
-      "the-atlantic",
-      "alex-reisner"
+      "the-economist"
     ],
-    "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/?utm_source=feed",
+    "url": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-b0dffe2b01c2",
+    "id": "feed-f7afe91457c6",
     "mediaType": "short-non-fiction",
-    "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+    "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
     "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
+    "consumed": "2026-12-10",
+    "notes": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats in minutes.",
     "tags": [
       "wired",
-      "hannah-lucinda-smith"
+      "louryn-strampe"
     ],
-    "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+    "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-d896647eb67f",
+    "id": "feed-62ee4c651228",
     "mediaType": "short-non-fiction",
-    "title": "The Year We Got Rid of the Phones",
+    "title": "The False Crisis of Family Estrangement",
     "creator": "The Atlantic",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "In 2026, the backlash against phones in schools and allowing kids on social media finally produced major changes. Now what?",
+    "consumed": "2026-12-10",
+    "notes": "Young adults as a whole get along quite well with their parents.",
     "tags": [
       "the-atlantic",
-      "kaitlyn-tiffany"
+      "olga-khazan"
     ],
-    "url": "https://www.theatlantic.com/technology/2026/12/2026-end-phone-based-childhood/689693/?utm_source=feed",
+    "url": "https://www.theatlantic.com/family/2026/12/family-estrangement-trend/689722/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-acd960434fc9",
+    "id": "feed-3cfb295ce50f",
     "mediaType": "short-non-fiction",
-    "title": "Top Commander Pushed for More Planning in Secret Message Before War",
-    "creator": "The New York Times",
+    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+    "creator": "WIRED",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.",
+    "consumed": "2026-12-10",
+    "notes": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
     "tags": [
-      "the-new-york-times",
-      "adam-entous-jonathan-swan-eric-schmitt-maggie-haberman-and-helene-cooper"
+      "wired",
+      "lauren-goode-louise-matsakis"
     ],
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-1125b97605a9",
+    "id": "feed-23d8ec3f5985",
     "mediaType": "short-non-fiction",
-    "title": "Twenty-Nine Favorites from a Year of Reading",
+    "title": "The Right’s Obsession With Sharia Law",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Texas Republicans made Islam a focal point of the midterms. What happens after the blue wave?",
+    "tags": [
+      "the-atlantic",
+      "hanna-rosin"
+    ],
+    "url": "https://www.theatlantic.com/podcasts/2026/12/the-rights-obsession-with-sharia-law/689729/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-87baa4d4610b",
+    "mediaType": "short-non-fiction",
+    "title": "The True-Crime Machine Is Not Done with JonBenét Ramsey",
     "creator": "The New Yorker",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "After a hundred and twenty-seven books (so far) in 2026, here are the standouts.",
+    "consumed": "2026-12-10",
+    "notes": "After thirty years, one of the most bizarre sagas of the nineteen-nineties retains its power to shock.",
     "tags": [
       "the-new-yorker",
-      "jia-tolentino"
+      "jessica-winter"
     ],
-    "url": "https://www.newyorker.com/books/what-were-reading/twenty-nine-favorites-from-a-year-of-reading",
+    "url": "https://www.newyorker.com/culture/progress-report/the-true-crime-machine-is-not-done-with-jonbenet-ramsey",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-b4ffd95b565d",
+    "id": "feed-a3a413909e35",
     "mediaType": "short-non-fiction",
-    "title": "Washington Readies for Senator A.O.C.",
+    "title": "The Twilight of the Trump Enablers",
     "creator": "The New Yorker",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-09",
-    "notes": "Alexandria Ocasio-Cortez says that she chose to run for the Senate rather than the Presidency because she wasn’t ready to leave New York—but also because she believes that it’s a better way to change American law.",
+    "consumed": "2026-12-10",
+    "notes": "As Mitch McConnell and other Trump-ambivalent Republicans leave the Senate, never forget that they could have stopped Trump’s worst excesses. They chose not to.",
     "tags": [
       "the-new-yorker",
-      "jes-s-rodr-guez"
+      "susan-b-glasser"
     ],
-    "url": "https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc",
+    "url": "https://www.newyorker.com/news/letter-from-trumps-washington/the-twilight-of-the-trump-enablers",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-2989e66ac3c0",
+    "mediaType": "short-non-fiction",
+    "title": "The Ukraine war is among the deadliest in two centuries",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Our analysis of historical conflicts",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-cad0603d8a8c",
+    "mediaType": "short-non-fiction",
+    "title": "The Unexpected Second Life of Nancy Meyers’s “The Holiday”",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "The Christmas rom-com that was panned in 2006 hits different in the thick of the loneliness epidemic.",
+    "tags": [
+      "the-new-yorker",
+      "kelly-marie-coyne"
+    ],
+    "url": "https://www.newyorker.com/culture/the-lede/the-unexpected-second-life-of-nancy-meyerss-the-holiday",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-78f49bd75d1b",
+    "mediaType": "short-non-fiction",
+    "title": "The Vibes at Sephora Exactly",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "It feels like someone said, “Should we make this even a tiny bit pleasant?” and that person was pushed into a volcano.",
+    "tags": [
+      "the-new-yorker",
+      "emma-rathbone"
+    ],
+    "url": "https://www.newyorker.com/humor/shouts-murmurs/the-vibes-at-sephora-exactly",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-284416de66f5",
+    "mediaType": "short-non-fiction",
+    "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
+    "tags": [
+      "wired",
+      "julian-chokkattu"
+    ],
+    "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-a309a5ee9a32",
+    "mediaType": "short-non-fiction",
+    "title": "What Makes Someone Tone-Deaf?",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "An opera singer’s stroke damage sheds light on how our brains process music.",
+    "tags": [
+      "the-atlantic",
+      "sarah-zhang"
+    ],
+    "url": "https://www.theatlantic.com/science/2026/12/opera-singer-stroke-tone-deafness/689710/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-aa4ff6717d3d",
+    "mediaType": "short-non-fiction",
+    "title": "What the biggest and newest Guggenheim reveals",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Art museums are brands as well as buildings",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-62e88a4fe2c1",
+    "mediaType": "short-non-fiction",
+    "title": "Why Can’t America’s Public Schools Communicate in Simple Language?",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Districts across the country use writing so awful that no competent teacher would allow it in a freshman composition class.",
+    "tags": [
+      "the-atlantic",
+      "conor-friedersdorf"
+    ],
+    "url": "https://www.theatlantic.com/newsletters/2026/12/america-public-schools-communication-problem-lausd/689732/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-d8fd7ef1247f",
+    "mediaType": "short-non-fiction",
+    "title": "Why J.R.R. Tolkien never goes out of date",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "So long as power corrupts, evil rings will seem relevant",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-91f3474f9ba1",
+    "mediaType": "short-non-fiction",
+    "title": "Why New York Sacrificed Its Safe Subways",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-10",
+    "notes": "Jacky Liang’s killing was preventable.",
+    "tags": [
+      "the-atlantic",
+      "nicole-gelinas"
+    ],
+    "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
