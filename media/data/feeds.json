@@ -1,72 +1,518 @@
 [
   {
-    "id": "feed-e03442575040",
+    "id": "feed-f09b4b765bc6",
     "mediaType": "short-non-fiction",
-    "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+    "title": "A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges",
     "creator": "The New York Times",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-13",
-    "notes": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
+    "consumed": "2026-12-14",
+    "notes": "Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.",
     "tags": [
       "the-new-york-times",
-      "mitch-smith-kim-bellware-and-gary-achterberg"
+      "shawn-hubler-and-jill-cowan"
     ],
-    "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+    "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-05c99a1d474c",
+    "id": "feed-afd0fdfd00c5",
     "mediaType": "short-non-fiction",
-    "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
+    "title": "Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang",
     "creator": "The New York Times",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-13",
-    "notes": "The gathering was one of several across the country organized to memorialize Mr. Liang and to combat anti-Asian hate.",
+    "consumed": "2026-12-14",
+    "notes": "The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.",
     "tags": [
       "the-new-york-times",
-      "maia-coleman-and-andrea-barnes"
+      "anna-kod-and-derrick-bryson-taylor"
     ],
-    "url": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
+    "url": "https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-2f21a5ff2eaf",
+    "id": "feed-aa53237bf235",
     "mediaType": "short-non-fiction",
-    "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+    "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
     "creator": "The New York Times",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-13",
-    "notes": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+    "consumed": "2026-12-14",
+    "notes": "He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”",
     "tags": [
       "the-new-york-times",
-      "emily-davies"
+      "anita-gates"
     ],
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+    "url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
   },
   {
-    "id": "feed-7a6737e281d9",
+    "id": "feed-4c38e3c55d5b",
     "mediaType": "short-non-fiction",
-    "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+    "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
     "creator": "The New York Times",
     "year": 2026,
     "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+    "consumed": "2026-12-14",
+    "notes": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.",
     "tags": [
       "the-new-york-times",
-      "peter-baker"
+      "adam-goldman-and-michael-schwirtz"
     ],
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+    "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-37e118c88067",
+    "mediaType": "short-non-fiction",
+    "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-14",
+    "notes": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.",
+    "tags": [
+      "the-new-york-times",
+      "william-j-broad-and-david-e-sanger"
+    ],
+    "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-1debe886c573",
+    "mediaType": "short-non-fiction",
+    "title": "When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-14",
+    "notes": "A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.",
+    "tags": [
+      "the-new-york-times",
+      "derrick-bryson-taylor-and-mike-peed"
+    ],
+    "url": "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-47a01ab2bfd9",
+    "mediaType": "short-non-fiction",
+    "title": "“Beginner,” by Ethan Coen",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "His plea for help, he knew, would be met only with silence as she thought about how to deflect it.",
+    "tags": [
+      "the-new-yorker",
+      "ethan-coen"
+    ],
+    "url": "https://www.newyorker.com/magazine/2026/12/21/beginner-fiction-ethan-coen",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-4e9c3fa448b3",
+    "mediaType": "short-non-fiction",
+    "title": "“Ecopoetics,” by Tadeusz Dąbrowski",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "“Praise be to the suburban hangars / on which sunset salmon are spawning.”",
+    "tags": [
+      "the-new-yorker",
+      "tadeusz-d-browski"
+    ],
+    "url": "https://www.newyorker.com/magazine/2026/12/21/ecopoetics-tadeusz-dabrowski-poem",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-88c2f7ad4f1f",
+    "mediaType": "short-non-fiction",
+    "title": "“New Year,” by Kaveh Akbar",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "“I come here / to be helped.”",
+    "tags": [
+      "the-new-yorker",
+      "kaveh-akbar"
+    ],
+    "url": "https://www.newyorker.com/magazine/2026/12/21/new-year-kaveh-akbar-poem",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-bad424c2a925",
+    "mediaType": "short-non-fiction",
+    "title": "<em>SNL</em> Has a Jingle for Your Dysfunctional-Family Holiday",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "In a chipper song, it traded joy for eye rolls and angst.",
+    "tags": [
+      "the-atlantic",
+      "paula-mej-a"
+    ],
+    "url": "https://www.theatlantic.com/culture/2026/12/snl-dysfuctional-family-holiday-song/689766/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-8ad2d3df34a0",
+    "mediaType": "short-non-fiction",
+    "title": "A Deadly Coverup in El Salvador’s Prisons",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "How a crackdown on gangs became a humanitarian crisis.",
+    "tags": [
+      "the-new-yorker",
+      "danielle-mackey"
+    ],
+    "url": "https://www.newyorker.com/news/letter-from-el-salvador/a-deadly-coverup-in-el-salvadors-prisons",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-3eba8a4fa127",
+    "mediaType": "short-non-fiction",
+    "title": "David Lisnard’s surge is upending France’s presidential race",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Lisnardmania is energising the centre of French politics, at last",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-a334707b3739",
+    "mediaType": "short-non-fiction",
+    "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
+    "tags": [
+      "wired",
+      "molly-higgins"
+    ],
+    "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-82290f61d1fe",
+    "mediaType": "short-non-fiction",
+    "title": "Ethan Coen on Feeling Your Way Forward in a Story",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "The author discusses his story “Beginner.”",
+    "tags": [
+      "the-new-yorker",
+      "deborah-treisman"
+    ],
+    "url": "https://www.newyorker.com/books/this-week-in-fiction/ethan-coen-12-21-26",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-7ff5a4e0c76c",
+    "mediaType": "short-non-fiction",
+    "title": "European banks lack continental scale. Can they bulk up?",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Consolidation is happening, but only country by country",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-3dfefaa653af",
+    "mediaType": "short-non-fiction",
+    "title": "How Russia Began Thinking the Unthinkable Again",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "A direct attack on a NATO country could be right around the corner.",
+    "tags": [
+      "the-atlantic",
+      "robert-kagan"
+    ],
+    "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-3e1552ddb2b3",
+    "mediaType": "short-non-fiction",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "tags": [
+      "wired",
+      "reece-rogers"
+    ],
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-3e9ed0a6db6a",
+    "mediaType": "short-non-fiction",
+    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
+    "tags": [
+      "wired",
+      "yasemin-saplakoglu"
+    ],
+    "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-1c477441c0b7",
+    "mediaType": "short-non-fiction",
+    "title": "India is embarrassing itself with its approach to Pakistan",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "The bigger, more powerful country comes off as small-minded",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-e91f0ba88eab",
+    "mediaType": "short-non-fiction",
+    "title": "Philadelphia to Host 2028 Democratic National Convention",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
+    "tags": [
+      "the-new-york-times",
+      "reid-j-epstein-and-shane-goldmacher"
+    ],
+    "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-66ff722a7474",
+    "mediaType": "short-non-fiction",
+    "title": "Presidential Power After Trump",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Bipartisan steps that could be taken to prevent a future President from reprising Trump’s abuses are no mystery. Will the new Congress act?",
+    "tags": [
+      "the-new-yorker",
+      "david-d-kirkpatrick"
+    ],
+    "url": "https://www.newyorker.com/magazine/2026/12/21/presidential-power-after-trump",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-9b8a9d641c58",
+    "mediaType": "short-non-fiction",
+    "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+    "creator": "The New York Times",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+    "tags": [
+      "the-new-york-times",
+      "keith-bradsher"
+    ],
+    "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-0e94d7ed2a08",
+    "mediaType": "short-non-fiction",
+    "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+    "tags": [
+      "wired",
+      "kat-merck"
+    ],
+    "url": "https://www.wired.com/review/rocco-essential-fridge/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-c0f7388a2a77",
+    "mediaType": "short-non-fiction",
+    "title": "The Best Dishes I Ate in 2026",
+    "creator": "The New Yorker",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "A New Yorker restaurant critic compiles her favorite new menu items from a year in dining out.",
+    "tags": [
+      "the-new-yorker",
+      "helen-rosner"
+    ],
+    "url": "https://www.newyorker.com/culture/2026-in-review/the-best-dishes-i-ate-in-2026",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-3ea7c8bdf871",
+    "mediaType": "short-non-fiction",
+    "title": "The Red Spider",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Day 13 of the 2026 Space Telescope Advent Calendar",
+    "tags": [
+      "the-atlantic",
+      "alan-taylor"
+    ],
+    "url": "https://www.theatlantic.com/photography/2026/12/day-13-2026-space-telescope-advent-calendar-red-spider/689736/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-323d36e5724d",
+    "mediaType": "short-non-fiction",
+    "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+    "creator": "WIRED",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+    "tags": [
+      "wired",
+      "jason-parham"
+    ],
+    "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-2e815bf06c5e",
+    "mediaType": "short-non-fiction",
+    "title": "What Does It Mean to Believe?",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "For the poet Christian Wiman, belief is what you do even when your faith wavers.",
+    "tags": [
+      "the-atlantic",
+      "david-brooks"
+    ],
+    "url": "https://www.theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721/?utm_source=feed",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-1584dfb4b8ea",
+    "mediaType": "short-non-fiction",
+    "title": "When will AI start improving itself recursively?",
+    "creator": "The Economist",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "Researchers at the field’s biggest conference are divided",
+    "tags": [
+      "the-economist"
+    ],
+    "url": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+    "spotlight": false,
+    "list": "shelf",
+    "source": "feed"
+  },
+  {
+    "id": "feed-cf4193843641",
+    "mediaType": "short-non-fiction",
+    "title": "When Your Child Trusts AI More Than They Trust You",
+    "creator": "The Atlantic",
+    "year": 2026,
+    "status": "finished",
+    "consumed": "2026-12-13",
+    "notes": "A growing number of kids are using chatbots for help with their toughest problems.",
+    "tags": [
+      "the-atlantic",
+      "russell-shaw"
+    ],
+    "url": "https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/?utm_source=feed",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -124,24 +570,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-2e99e6de765c",
-    "mediaType": "short-non-fiction",
-    "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
-    "tags": [
-      "the-new-york-times",
-      "lisa-lerer"
-    ],
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-7d78f02dc577",
     "mediaType": "short-non-fiction",
     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
@@ -162,33 +590,16 @@
   {
     "id": "feed-fd3c768e72d0",
     "mediaType": "short-non-fiction",
-    "title": "Andy Burnham promised to end rough sleeping by Christmas",
+    "title": "Andy Burnham’s drive to end rough sleeping is off to a bad start",
     "creator": "The Economist",
     "year": 2026,
     "status": "finished",
     "consumed": "2026-12-12",
-    "notes": "How’s that going?",
+    "notes": "Charities fill what gaps they can",
     "tags": [
       "the-economist"
     ],
-    "url": "https://www.economist.com/britain/2026/12/12/andy-burnham-promised-to-end-rough-sleeping-by-christmas",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-e2fd48b943d9",
-    "mediaType": "short-non-fiction",
-    "title": "Backstage in Amish Country",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "The small town where mega-concerts are made",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/podcasts/2026/12/12/backstage-in-amish-country",
+    "url": "https://www.economist.com/britain/2026/12/12/andy-burnhams-drive-to-end-rough-sleeping-is-off-to-a-bad-start",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -206,112 +617,6 @@
       "the-economist"
     ],
     "url": "https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-7872dc30d73f",
-    "mediaType": "short-non-fiction",
-    "title": "Bob Woodward’s Lessons for Reporting on the Powerful",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "The journalist shares his advice for interviewing Presidents and confidential sources, including to “shut the F up”: as he puts it, “I’ve never learned anything talking.”",
-    "tags": [
-      "the-new-yorker"
-    ],
-    "url": "https://www.newyorker.com/podcast/political-scene/bob-woodwards-lessons-for-reporting-on-the-powerful",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-9c943de20b26",
-    "mediaType": "short-non-fiction",
-    "title": "Checks and Balance newsletter: Medicare for Some",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "John Prideaux, our executive editor, on what it would take to give all Americans health care",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-9c3ea35cd6e3",
-    "mediaType": "short-non-fiction",
-    "title": "Chuck Schumer’s Imaginary Constituents",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Meet Joe Bailey.",
-    "tags": [
-      "the-atlantic",
-      "alexandra-petri"
-    ],
-    "url": "https://www.theatlantic.com/newsletters/2026/12/chuck-schumer-imaginary-constituents/689762/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-2cc949c3de67",
-    "mediaType": "short-non-fiction",
-    "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-    "tags": [
-      "wired",
-      "kat-merck"
-    ],
-    "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-ce59f6a48272",
-    "mediaType": "short-non-fiction",
-    "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
-    "tags": [
-      "the-new-york-times",
-      "ruth-graham"
-    ],
-    "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-13472a41a35d",
-    "mediaType": "short-non-fiction",
-    "title": "ICE Claims Authority to Investigate Its Own Shootings",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
-    "tags": [
-      "the-new-york-times",
-      "hamed-aleaziz-and-devlin-barrett"
-    ],
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -335,59 +640,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-3bd6c42b247c",
-    "mediaType": "short-non-fiction",
-    "title": "Plot Twist newsletter: The best museums you’ve never heard of",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Alexandra Suich Bass, our culture editor, looks at the collections worth your time",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/culture/2026/12/12/plot-twist-newsletter-the-best-museums-youve-never-heard-of",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-95e7527e1879",
-    "mediaType": "short-non-fiction",
-    "title": "Remembering Chris Adrian, the Novelist and Doctor",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "In his fiction, he was a visionary world-builder. On the ward, he cared for children with incurable cancers. As a friend, he was deliciously, wickedly funny.",
-    "tags": [
-      "the-new-yorker",
-      "nathan-englander"
-    ],
-    "url": "https://www.newyorker.com/culture/postscript/remembering-chris-adrian-the-novelist-and-doctor",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-19cfe67066e0",
-    "mediaType": "short-non-fiction",
-    "title": "So I Hired an AI Wife",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "It was surprisingly effective—but having a bot as the middleman between my family and me was disturbing.",
-    "tags": [
-      "the-atlantic",
-      "ashley-parker"
-    ],
-    "url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-d023473dc4e7",
     "mediaType": "short-non-fiction",
     "title": "The Arctic Gets a Failing Report Card for 2026",
@@ -406,60 +658,6 @@
     "source": "feed"
   },
   {
-    "id": "feed-3a606fbe9f06",
-    "mediaType": "short-non-fiction",
-    "title": "The Austerity Economy Is Coming",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Holiday shopping will soon feel very different.",
-    "tags": [
-      "the-atlantic",
-      "ryan-avent"
-    ],
-    "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-cffc04238c61",
-    "mediaType": "short-non-fiction",
-    "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-    "tags": [
-      "wired",
-      "nena-farrell"
-    ],
-    "url": "https://www.wired.com/story/gifts-for-book-lovers/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-c539ae8ddfb8",
-    "mediaType": "short-non-fiction",
-    "title": "The Best Way to Inhabit Someone Else’s World",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "Fiction can change the way we experience reality.",
-    "tags": [
-      "the-atlantic",
-      "rafaela-jinich"
-    ],
-    "url": "https://www.theatlantic.com/newsletters/2026/12/fiction-experience-reality-books/689760/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
     "id": "feed-3980868f3288",
     "mediaType": "short-non-fiction",
     "title": "The Black Eye Galaxy",
@@ -473,24 +671,6 @@
       "alan-taylor"
     ],
     "url": "https://www.theatlantic.com/photography/2026/12/day-12-2026-space-telescope-advent-calendar-black-eye-galaxy/689635/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-a7a1ae63d230",
-    "mediaType": "short-non-fiction",
-    "title": "The Making of Martin Luther King, Jr.,’s Dream",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "On a whim, the civil-rights icon Xernona Clayton looked through her late husband’s old desk—and found a handwritten draft of the Reverend’s historic speech.",
-    "tags": [
-      "the-new-yorker",
-      "charles-bethea"
-    ],
-    "url": "https://www.newyorker.com/magazine/2026/12/21/the-making-of-martin-luther-king-jrs-dream",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
@@ -527,184 +707,6 @@
       "the-editors"
     ],
     "url": "https://www.theatlantic.com/national/2026/12/leadership-congress-washington-week/689764/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-7bb1a77a8eaa",
-    "mediaType": "short-non-fiction",
-    "title": "What We Know About Liang Jiecai’s Fatal Subway Attack",
-    "creator": "The New York Times",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.",
-    "tags": [
-      "the-new-york-times",
-      "claire-fahy"
-    ],
-    "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-66784cffc789",
-    "mediaType": "short-non-fiction",
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-    "tags": [
-      "wired",
-      "fernanda-gonz-lez"
-    ],
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-3f875438fa5d",
-    "mediaType": "short-non-fiction",
-    "title": "Who Owns Harry Potter?",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-12",
-    "notes": "The commercial success of HBO’s new series is virtually guaranteed, but the story’s soul still feels up for grabs.",
-    "tags": [
-      "the-new-yorker",
-      "katy-waldman"
-    ],
-    "url": "https://www.newyorker.com/culture/the-weekend-essay/who-owns-harry-potter",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-ed165e31b97e",
-    "mediaType": "short-non-fiction",
-    "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon.",
-    "tags": [
-      "wired",
-      "jorge-garay"
-    ],
-    "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-032a5e259247",
-    "mediaType": "short-non-fiction",
-    "title": "The Bittersweet Balm of Mike Leigh’s “Tender Loving Care”",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "In what may be the director’s final film, four characters face an uncertain future with warmth, humor, and hard-won grace.",
-    "tags": [
-      "the-new-yorker",
-      "justin-chang"
-    ],
-    "url": "https://www.newyorker.com/culture/the-current-cinema/the-bittersweet-balm-of-mike-leighs-tender-loving-care",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-ece7b9fb3d8a",
-    "mediaType": "short-non-fiction",
-    "title": "Trump’s Bet on Huang Is Souring Before Our Eyes",
-    "creator": "The Atlantic",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "Congress, public opinion, and even the stock market have turned against the Nvidia CEO. What accounts for President Trump’s unusually steadfast support for him?",
-    "tags": [
-      "the-atlantic",
-      "david-a-graham"
-    ],
-    "url": "https://www.theatlantic.com/newsletters/2026/12/trumps-bet-jensen-huang-souring/689763/?utm_source=feed",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-5d33d8a0309b",
-    "mediaType": "short-non-fiction",
-    "title": "Vladimir Putin’s conflict moves to Kyiv’s streets",
-    "creator": "The Economist",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "A suspected car bomb suggests his agents are back at work in Ukraine",
-    "tags": [
-      "the-economist"
-    ],
-    "url": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-f3479e693ffa",
-    "mediaType": "short-non-fiction",
-    "title": "What Counts As a Measles Death?",
-    "creator": "WIRED",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
-    "tags": [
-      "wired",
-      "emily-mullin"
-    ],
-    "url": "https://www.wired.com/story/what-counts-as-a-measles-death/",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-7477ace8ccc9",
-    "mediaType": "short-non-fiction",
-    "title": "Will Gadi Eisenkot Change Israel?",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "The incoming Prime Minister was a top military commander, yet his opponents claim he will destroy Israel’s security. What will his leadership mean for Israelis and Palestinians?",
-    "tags": [
-      "the-new-yorker"
-    ],
-    "url": "https://www.newyorker.com/podcast/the-new-yorker-radio-hour/will-gadi-eisenkot-change-israel",
-    "spotlight": false,
-    "list": "shelf",
-    "source": "feed"
-  },
-  {
-    "id": "feed-fbbbc57a2fba",
-    "mediaType": "short-non-fiction",
-    "title": "Yo La Tengo’s Songs Are Never Done",
-    "creator": "The New Yorker",
-    "year": 2026,
-    "status": "finished",
-    "consumed": "2026-12-11",
-    "notes": "The band’s yearly eight-night Hanukkah residency at the Bowery Ballroom is both an endurance test and a storied holiday tradition.",
-    "tags": [
-      "the-new-yorker",
-      "isaac-butler"
-    ],
-    "url": "https://www.newyorker.com/culture/persons-of-interest/yo-la-tengos-songs-are-never-done",
     "spotlight": false,
     "list": "shelf",
     "source": "feed"
